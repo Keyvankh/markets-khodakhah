@@ -85,6 +85,7 @@ th{font-weight:600;font-size:13px;color:var(--mute)}
 .about .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
 .about h2{font-size:28px;color:#fff}.about a{color:#fff}
 .paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:0 0 56px}.paths a,.paths div{display:block;padding:22px 24px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink)}.paths a:hover{border-color:var(--mute)}.paths b{display:block;font-size:22px;margin-bottom:6px}.paths span{display:block;color:var(--mute);font-size:15px;line-height:1.5}.paths .n{margin-top:10px;font-size:14px}.lesson{margin:0 0 56px}.lesson video{display:block;width:100%;border-radius:12px;background:#0e1117;aspect-ratio:16/9}.lesson .len{font-size:14px;color:var(--mute);margin:-6px 0 12px}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:16px 0 0;font-size:13.5px}.share span{color:var(--mute);margin-right:2px}.share a,.share button{display:inline-flex;align-items:center;gap:6px;font:inherit;font-weight:600;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:5px 12px;text-decoration:none;cursor:pointer}.share a:hover,.share button:hover{border-color:var(--acc);color:var(--acc)}.share .sh-native{color:#fff;background:var(--acc);border-color:var(--acc)}.share .sh-native:hover{color:#fff;filter:brightness(1.08)}.share [hidden]{display:none}.lesson .share{margin-top:-4px}
 .small{font-size:13.5px;color:var(--mute)}.about .small{color:#9fbfcb}
 ul.arch{list-style:none;padding:0;margin:0}ul.arch li{border-bottom:1px solid var(--line)}ul.arch a{display:block;padding:14px 0;text-decoration:none}ul.arch a:hover b{color:var(--acc)}
 footer{padding:28px max(5vw,16px);font-size:13px;color:var(--mute)}
@@ -193,6 +194,14 @@ document.querySelectorAll(".fig[data-chart]").forEach(el=>roCharts.observe(el));
 const mq=matchMedia("(prefers-color-scheme: dark)"), redraw=()=>{if(rm)rangeMap(rm);document.querySelectorAll(".fig[data-chart]").forEach(chart)};
 mq.addEventListener("change",redraw); new MutationObserver(redraw).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
 }
+
+document.querySelectorAll(".share").forEach(row=>{
+  const nat=row.querySelector(".sh-native"), cp=row.querySelector(".sh-copy");
+  if(nat&&navigator.share){nat.hidden=false;nat.addEventListener("click",()=>navigator.share({title:nat.dataset.title,url:nat.dataset.url}).catch(()=>{}));}
+  if(cp)cp.addEventListener("click",()=>{const done=()=>{cp.textContent="Link copied";setTimeout(()=>cp.textContent="Copy link",2000)};
+    if(navigator.clipboard)navigator.clipboard.writeText(cp.dataset.url).then(done,()=>prompt("Copy this link",cp.dataset.url));
+    else prompt("Copy this link",cp.dataset.url);});
+});
 </script>
 </body>
 </html>
