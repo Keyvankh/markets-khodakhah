@@ -96,6 +96,26 @@ footer{padding:28px max(5vw,16px);font-size:13px;color:var(--mute)}
 @media(max-width:600px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.kf{border:0;padding-inline-start:0}table{font-size:13px}.chart{padding:12px 8px 8px}.chart .fig{min-height:300px}}
 @media(prefers-reduced-motion:no-preference){.dot{transition:transform .6s ease}}
 </style>
+<script id="k1-consent">
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+(function(){
+var ID='G-PNGTEQX14C',C='k1_consent',W=window;
+function dom(){var h=location.hostname;return /(^|\.)khodakhah\.net$/.test(h)?'; domain=.khodakhah.net':'';}
+W.k1ConsentGet=function(){var m=document.cookie.match(new RegExp('(?:^|; )'+C+'=(yes|no)'));return m?m[1]:null;};
+W.k1Analytics=function(on){
+ document.cookie=C+'='+(on?'yes':'no')+'; max-age=15552000; path=/; SameSite=Lax'+(location.protocol==='https:'?'; Secure':'')+dom();
+ if(on){gtag('consent','update',{analytics_storage:'granted'});
+  if(!W.k1GaLoaded){W.k1GaLoaded=1;var s=document.createElement('script');s.async=true;
+   s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);
+   gtag('js',new Date());gtag('config',ID);}}
+ else{gtag('consent','update',{analytics_storage:'denied'});
+  document.cookie.split(';').forEach(function(x){var n=x.split('=')[0].trim();
+   if(n.indexOf('_ga')===0){document.cookie=n+'=; max-age=0; path=/'+dom();document.cookie=n+'=; max-age=0; path=/';}});}
+};
+if(W.k1ConsentGet()==='yes')W.k1Analytics(true);
+})();
+</script>
 </head>
 <body>
 <header class="mast"><div class="wrap"><a class="brandmark" href="/" aria-label="Swing Intelligence Markets, home"><img src="/brand/si-mark.svg" alt="" width="38" height="38"><span><b>Swing Intelligence</b> Markets</span></a>
@@ -795,7 +815,7 @@ window.K1LIVE={render:function(t){T=t;render(t)},open:function(id){open(id,false
 
 <article class="band"><div class="col"><h2 id="sources" style="margin-top:0">Sources</h2><div class="small"><ul><li>Fed decisions: FOMC statements of <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm" rel="noopener noreferrer nofollow" target="_blank">16 September</a> and <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm" rel="noopener noreferrer nofollow" target="_blank">28 October 2026</a>; <a href="https://www.federalreserve.gov/monetarypolicy/openmarket.htm" rel="noopener noreferrer nofollow" target="_blank">the Fed&#x27;s table of target-range changes</a>; <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" rel="noopener noreferrer nofollow" target="_blank">meeting calendar</a>.</li><li>Fed projections: <a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm" rel="noopener noreferrer nofollow" target="_blank">Summary of Economic Projections, 16 September 2026</a> (median 4.1% for 2026 and 2027, 3.9% for 2028, 3.6% for 2029, 3.2% longer run).</li><li>Fed officials: Chair Warsh, <a href="https://www.federalreserve.gov/newsevents/speech/warsh20260828a.htm" rel="noopener noreferrer nofollow" target="_blank">Jackson Hole speech, 28 August 2026</a> and <a href="https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261028.pdf" rel="noopener noreferrer nofollow" target="_blank">press conference, 28 October 2026</a>; Governor Waller, <a href="https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm" rel="noopener noreferrer nofollow" target="_blank">speech, 10 November 2026</a>.</li><li>Fed funds rate: FRED (Federal Reserve Bank of St. Louis) <a href="https://fred.stlouisfed.org/series/FEDFUNDS" rel="noopener noreferrer nofollow" target="_blank">effective federal funds rate (FEDFUNDS)</a>, monthly, July 1968 to October 2026, via TradingView. Hike dates from the Fed&#x27;s target changes since 1983; earlier cycles (1972-74, 1977-80, 1980-81) are dated from the effective rate and are approximate.</li><li>Inflation and growth: FRED <a href="https://fred.stlouisfed.org/series/PCEPILFE" rel="noopener noreferrer nofollow" target="_blank">core PCE prices (PCEPILFE)</a>, <a href="https://fred.stlouisfed.org/series/CPIAUCSL" rel="noopener noreferrer nofollow" target="_blank">CPI (CPIAUCSL)</a>, <a href="https://fred.stlouisfed.org/series/A191RL1Q225SBEA" rel="noopener noreferrer nofollow" target="_blank">real GDP growth</a>, <a href="https://fred.stlouisfed.org/series/DGS2" rel="noopener noreferrer nofollow" target="_blank">2-year Treasury yield (DGS2)</a>. For the real rate at each last hike, CPI year on year, the latest figure known then.</li><li>Gold: OANDA XAUUSD daily closes from 1970, via TradingView; cycle returns computed by K1 from the closes on the first and last hike dates.</li><li>Market pricing: <a href="https://www.cmegroup.com/markets/interest-rates/stirs/30-day-federal-fund.html" rel="noopener noreferrer nofollow" target="_blank">CME 30-day fed funds futures</a> prices on 30 November 2026, via TradingView; the implied average rate for a month is 100 minus the price.</li><li>Bank forecasts: <a href="https://www.gspublishing.com/content/research/en/reports/2026/11/16/7a9c39de-c84f-458e-a138-fd547ab80334.html" rel="noopener noreferrer nofollow" target="_blank">Goldman Sachs, 2027 US Outlook</a>; J.P. Morgan&#x27;s three-hike call as reported by <a href="https://investinglive.com/central-banks/j-p-morgan-now-sees-three-straight-fed-hikes-dropping-its-december-and-done-call/" rel="noopener noreferrer nofollow" target="_blank">investingLive</a>.</li><li>Policy rule: our calculation, a Taylor rule with a 1.2% real neutral rate (the Fed&#x27;s 3.2% long-run rate less its 2% target), core PCE at 3.3% and no output gap: 1.2 + 3.3 + 0.5 x (3.3 - 2) = about 5.15%.</li></ul>
 <p>Market commentary for information only, not investment advice. The odds are our judgement and can be wrong.</p></div></div></article>
-<footer><div class="wrap">Swing Intelligence Markets · by Keyvan Khodakhah · <span class="k1"><i></i>POWERED BY <b>K1</b></span> · Charts built from TradingView data · © Keyvan Khodakhah</div></footer>
+<footer><div class="wrap">Swing Intelligence Markets · by Keyvan Khodakhah · <span class="k1"><i></i>POWERED BY <b>K1</b></span> · Charts built from TradingView data · © Keyvan Khodakhah · <a href="#cookies" data-k1c-open>Cookie settings</a></div></footer>
 
 <script>
 {
@@ -881,6 +901,30 @@ document.querySelectorAll(".share").forEach(row=>{
     if(navigator.clipboard)navigator.clipboard.writeText(cp.dataset.url).then(done,()=>prompt("Copy this link",cp.dataset.url));
     else prompt("Copy this link",cp.dataset.url);});
 });
+</script>
+<div id="k1c" class="k1c" role="region" aria-label="Analytics choice" hidden>
+<p>May we use Google Analytics to count visits and see which pages are read? It sets cookies only if you allow it.
+No ads, and no selling of data. <a href="https://policies.google.com/technologies/partner-sites">How Google uses this data</a></p>
+<div class="k1c-b"><button type="button" data-k1c="yes">Allow</button><button type="button" data-k1c="no">No thanks</button></div>
+</div>
+<style>
+.k1c{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:620px;margin:0 auto;padding:16px 18px;
+background:#ffffff;color:#14202b;border:1px solid #c9d2da;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.18);
+font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.k1c[hidden]{display:none}.k1c p{margin:0 0 12px}.k1c a{color:#14202b}
+.k1c-b{display:flex;gap:10px;flex-wrap:wrap}
+.k1c button{font:inherit;font-weight:600;padding:8px 18px;border-radius:6px;border:1px solid #14202b;background:#14202b;
+color:#fff;cursor:pointer;min-height:40px}
+.k1c button:focus-visible{outline:3px solid #2370cd;outline-offset:2px}
+</style>
+<script id="k1-consent-ui">
+(function(){var b=document.getElementById('k1c');if(!b||!window.k1Analytics)return;
+if(!window.k1ConsentGet())b.hidden=false;
+b.addEventListener('click',function(e){var v=e.target.getAttribute&&e.target.getAttribute('data-k1c');if(!v)return;
+ window.k1Analytics(v==='yes');b.hidden=true;});
+document.querySelectorAll('[data-k1c-open]').forEach(function(a){a.addEventListener('click',function(e){
+ e.preventDefault();b.hidden=false;b.querySelector('button').focus();});});
+})();
 </script>
 </body>
 </html>

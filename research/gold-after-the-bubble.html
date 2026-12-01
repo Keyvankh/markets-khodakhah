@@ -96,6 +96,26 @@ footer{padding:28px max(5vw,16px);font-size:13px;color:var(--mute)}
 @media(max-width:600px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.kf{border:0;padding-inline-start:0}table{font-size:13px}.chart{padding:12px 8px 8px}.chart .fig{min-height:300px}}
 @media(prefers-reduced-motion:no-preference){.dot{transition:transform .6s ease}}
 </style>
+<script id="k1-consent">
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+(function(){
+var ID='G-PNGTEQX14C',C='k1_consent',W=window;
+function dom(){var h=location.hostname;return /(^|\.)khodakhah\.net$/.test(h)?'; domain=.khodakhah.net':'';}
+W.k1ConsentGet=function(){var m=document.cookie.match(new RegExp('(?:^|; )'+C+'=(yes|no)'));return m?m[1]:null;};
+W.k1Analytics=function(on){
+ document.cookie=C+'='+(on?'yes':'no')+'; max-age=15552000; path=/; SameSite=Lax'+(location.protocol==='https:'?'; Secure':'')+dom();
+ if(on){gtag('consent','update',{analytics_storage:'granted'});
+  if(!W.k1GaLoaded){W.k1GaLoaded=1;var s=document.createElement('script');s.async=true;
+   s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);
+   gtag('js',new Date());gtag('config',ID);}}
+ else{gtag('consent','update',{analytics_storage:'denied'});
+  document.cookie.split(';').forEach(function(x){var n=x.split('=')[0].trim();
+   if(n.indexOf('_ga')===0){document.cookie=n+'=; max-age=0; path=/'+dom();document.cookie=n+'=; max-age=0; path=/';}});}
+};
+if(W.k1ConsentGet()==='yes')W.k1Analytics(true);
+})();
+</script>
 </head>
 <body>
 <header class="mast"><div class="wrap"><a class="brandmark" href="/" aria-label="Swing Intelligence Markets, home"><img src="/brand/si-mark.svg" alt="" width="38" height="38"><span><b>Swing Intelligence</b> Markets</span></a>
@@ -554,7 +574,7 @@ window.K1LIVE={render:function(t){T=t;render(t)},open:function(id){open(id,false
 
 <article class="band"><div class="col"><h2 id="sources" style="margin-top:0">Sources</h2><div class="small"><p>Sources are linked where each figure is used. Historical inflation, interest rate, real yield, dollar and oil figures are FRED monthly data (series CPIAUCNS, FEDFUNDS, DFII10, TWEXMMTH, DTWEXBGS, WTISPLC). Historical gold prices are LBMA fixes where available; the World Gold Council&#x27;s month-end series (<a href="https://www.gold.org/goldhub/research/whats-bear-case-gold-historical-perspective/19836" rel="noopener noreferrer nofollow" target="_blank">bear case study</a>) gives somewhat smaller falls because it misses daily extremes. Other history: <a href="https://www.lbma.org.uk/articles/lbma-london-gold-price-breaks-all-time-record-as-year-draws-to-a-close" rel="noopener noreferrer nofollow" target="_blank">LBMA</a>, <a href="https://www.gold.org/central-banks/central-bank-gold-agreements" rel="noopener noreferrer nofollow" target="_blank">WGC on the central bank gold agreements</a>, <a href="https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2003/an-analysis-of-the-uk-gold-auctions-1999-2002" rel="noopener noreferrer nofollow" target="_blank">Bank of England on the UK gold sales</a>, <a href="https://www.clevelandfed.org/en/newsroom-and-events/publications/economic-commentary/economic-commentary-archives/1980-economic-commentaries/ec-19800128-the-surge-in-gold-prices.aspx" rel="noopener noreferrer nofollow" target="_blank">Cleveland Fed, 1980</a>. Macro outlook: <a href="https://kpmg.com/us/en/articles/2026/november-2026-economic-compass.html" rel="noopener noreferrer nofollow" target="_blank">KPMG Economic Compass, Nov 2026</a>, <a href="https://www.fxstreet.com/news/us-dollar-fed-support-before-a-2h27-reversal-ocbc-202611180828" rel="noopener noreferrer nofollow" target="_blank">OCBC via FXStreet</a>. Our 200-day average reading uses daily closes of PAXG, a token backed by physical gold.</p>
 <p>This is market commentary for information only, not investment advice. Scenario odds and price ranges are our judgement and can be wrong. Gold prices can fall further and faster than any range shown here.</p></div></div></article>
-<footer><div class="wrap">Swing Intelligence Markets · by Keyvan Khodakhah · <span class="k1"><i></i>POWERED BY <b>K1</b></span> · Charts built from TradingView data · © Keyvan Khodakhah</div></footer>
+<footer><div class="wrap">Swing Intelligence Markets · by Keyvan Khodakhah · <span class="k1"><i></i>POWERED BY <b>K1</b></span> · Charts built from TradingView data · © Keyvan Khodakhah · <a href="#cookies" data-k1c-open>Cookie settings</a></div></footer>
 
 <script>
 {
@@ -640,6 +660,30 @@ document.querySelectorAll(".share").forEach(row=>{
     if(navigator.clipboard)navigator.clipboard.writeText(cp.dataset.url).then(done,()=>prompt("Copy this link",cp.dataset.url));
     else prompt("Copy this link",cp.dataset.url);});
 });
+</script>
+<div id="k1c" class="k1c" role="region" aria-label="Analytics choice" hidden>
+<p>May we use Google Analytics to count visits and see which pages are read? It sets cookies only if you allow it.
+No ads, and no selling of data. <a href="https://policies.google.com/technologies/partner-sites">How Google uses this data</a></p>
+<div class="k1c-b"><button type="button" data-k1c="yes">Allow</button><button type="button" data-k1c="no">No thanks</button></div>
+</div>
+<style>
+.k1c{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:620px;margin:0 auto;padding:16px 18px;
+background:#ffffff;color:#14202b;border:1px solid #c9d2da;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.18);
+font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.k1c[hidden]{display:none}.k1c p{margin:0 0 12px}.k1c a{color:#14202b}
+.k1c-b{display:flex;gap:10px;flex-wrap:wrap}
+.k1c button{font:inherit;font-weight:600;padding:8px 18px;border-radius:6px;border:1px solid #14202b;background:#14202b;
+color:#fff;cursor:pointer;min-height:40px}
+.k1c button:focus-visible{outline:3px solid #2370cd;outline-offset:2px}
+</style>
+<script id="k1-consent-ui">
+(function(){var b=document.getElementById('k1c');if(!b||!window.k1Analytics)return;
+if(!window.k1ConsentGet())b.hidden=false;
+b.addEventListener('click',function(e){var v=e.target.getAttribute&&e.target.getAttribute('data-k1c');if(!v)return;
+ window.k1Analytics(v==='yes');b.hidden=true;});
+document.querySelectorAll('[data-k1c-open]').forEach(function(a){a.addEventListener('click',function(e){
+ e.preventDefault();b.hidden=false;b.querySelector('button').focus();});});
+})();
 </script>
 </body>
 </html>
