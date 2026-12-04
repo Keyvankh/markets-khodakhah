@@ -1,0 +1,50 @@
+# Swing Intelligence Markets
+
+> Daily and weekly analysis of gold, silver, Bitcoin and US stocks: what moved, why, and where each market sits in its range. Updated every weekday.
+
+Written by Keyvan Khodakhah, a UK trader and researcher, with K1, his own research system. A morning note comes out before the London open on weekdays, with an afternoon update, and a weekly review on Sundays. Every note dates its prices and lists its sources. Research reports test one question with data and say how they could be wrong. Information only: not investment advice, and no buy or sell signals.
+
+## Market outlooks
+
+- [Market forecasts: gold, silver, Bitcoin and US stocks](https://markets.khodakhah.net/forecasts.html): Gold, silver, Bitcoin and US stock market forecasts, updated every weekday: the latest view, what could happen next and where each market sits in its range.
+- [Bitcoin power-law model bands](https://markets.khodakhah.net/valuation.html): Bitcoin against its power-law model and nine bands: on 3 December 2026 it closed at $52,853, 62% below the model value of $140,849. The formula, the chart…
+- [Gold price forecast and outlook: scenarios to 2027](https://markets.khodakhah.net/gold.html): Gold price forecast, updated every weekday: today's analysis, short-term scenarios, the outlook to mid-2027 from our research, and what moves the price.
+- [Silver price prediction and outlook, updated every weekday](https://markets.khodakhah.net/silver.html): Silver price outlook, updated every weekday: today's analysis, what could move the price next, where silver sits in its range, and what drives it.
+- [Bitcoin price prediction and outlook, updated every weekday](https://markets.khodakhah.net/bitcoin.html): Bitcoin price outlook, updated every weekday: today's analysis, what could move the price next, where Bitcoin sits in its range, and what drives crypto.
+- [Stock market forecast: S&P 500, Nasdaq and Dow outlook](https://markets.khodakhah.net/us-indices.html): Stock market outlook for the S&P 500, Nasdaq 100 and Dow, updated every weekday: today's analysis, what could move markets next, and what drives US stocks.
+
+## Research
+
+- [Research: in-depth reports](https://markets.khodakhah.net/research/): In-depth research on gold, silver, Bitcoin and the economy: history, scenarios and what to watch. (2026-12-04)
+- [Take profit at the first target or hold? A 30-year backtest on gold and crypto](https://markets.khodakhah.net/research/we-tested-it-bank-profit-at-t1.html): A trade reaches its first target, then turns and gives the profit back. Would banking at the first target have been better? We tested four ways of doing it… (2026-12-04)
+- [Silver price forecast to mid-2027: four scenarios and their odds](https://markets.khodakhah.net/research/silver-to-mid-2027.html): After a 63% fall from its January record, silver is far below its trend and cheaper against gold than in almost any month since 1970, but it has not… (2026-12-03)
+- [Is bitcoin at risk from AI and quantum computing? The NSA warning explained](https://markets.khodakhah.net/research/crypto-quantum-ai-warning.html): On 3 December crypto lost $140-180 billion in a day, depending on the data source, after US agencies and eight tech companies urged a fast move to… (2026-12-03)
+- [Should you buy bitcoin after a crash? Data from every 10% drop since 2017](https://markets.khodakhah.net/research/crypto-buy-after-crash.html): Bitcoin fell more than 10% on 3 December to about $52,800, dipping through the average price its holders paid. We tested every crash of 10% or more in a… (2026-12-03)
+- [Gold price forecast to mid-2027: four scenarios and their odds](https://markets.khodakhah.net/research/gold-to-mid-2027.html): After a 33% fall from its January record, gold has stopped falling fast but has not yet turned. Where it stands on eleven measures, what eight past falls… (2026-12-01)
+- [Fed rate hikes and the gold price: what ten cycles show](https://markets.khodakhah.net/research/fed-hikes-and-gold.html): The Fed is raising rates again. How far it is likely to go, what markets, banks and a simple policy rule say, and what ten hiking cycles since 1972 tell us… (2026-11-30)
+- [Will gold go back up? Gold after the 2026 bubble](https://markets.khodakhah.net/research/gold-after-the-bubble.html): Gold doubled in a year, then fell 39% from its January record. What past gold bear markets say, how today compares, four scenarios for the next 12 months… (2026-11-29)
+
+## Latest analysis
+
+- [US jobs fall by 6,000 and Nvidia slides as gold recovers above $3,700](https://markets.khodakhah.net/daily/2026-12-04.html): November payrolls missed forecasts badly and earlier months were revised down, easing fears of a half-point Fed rise next week. Gold recovered part of its… (2026-12-04)
+- [Gold hits a two-week high as an encryption scare drives Bitcoin to its lowest since 2024](https://markets.khodakhah.net/daily/2026-12-03.html): Money moved from crypto into metals after a US security warning on encryption, while record-low jobless claims and a strong services survey kept next… (2026-12-03)
+- [Oil shock lifts gold and silver while Wall Street rotates out of AI chips](https://markets.khodakhah.net/daily/2026-12-02.html): Brent jumped to about $96 on new Hormuz attacks and a soft ADP report left Fed pricing unchanged; gold rose 1.3% and silver 3.3% as Nvidia fell 4%. (2026-12-02)
+- [US factories stay strong as price pressure eases; gold and silver bounce](https://markets.khodakhah.net/daily/2026-12-01.html): ISM manufacturing held at 55.4 with prices paid down to 70.2, and euro-area inflation slowed to 3.7%; a softer dollar lifted the metals while the Fed's 9… (2026-12-01)
+- [Stocks extend their rebound, but strong US data keep the Fed hike path in place](https://markets.khodakhah.net/daily/2026-11-30.html): The Chicago PMI jumped to 57.4 and the 10-year yield edged up to about 4.96%. Gold gave back an early jump towards $3,700 and Bitcoin slipped under… (2026-11-30)
+- [Wall Street's best week in a year as metals rebound and crypto lags](https://markets.khodakhah.net/weekly/2026-11-29.html): Nvidia's leadership U-turn lifted the S&P 500 5.6% and gold rose 3.2%, but record fund outflows kept Bitcoin near $59,000 ahead of a jobs report that will… (2026-11-29)
+- [Holiday rally fades: Nasdaq gain shrinks to 0.6% and Bitcoin slips under $59,000](https://markets.khodakhah.net/daily/2026-11-27.html): US index futures were up more than 2% before the bell, but Nvidia turned lower after the open while yields and the dollar edged up. Gold held most of its… (2026-11-27)
+- [Tariff relief lifts Europe while gold, silver and Bitcoin hold near their lows](https://markets.khodakhah.net/daily/2026-11-26.html): A milder-than-feared US tariff plan sent the DAX up 2.3% with Wall Street shut for Thanksgiving, but near-certain December rate hikes keep pressure on… (2026-11-26)
+- [Gold, Bitcoin and the Nasdaq ended the day in the bottom of their ranges](https://markets.khodakhah.net/daily/2026-11-25.html): Hot US inflation and a near-certain December Fed hike set off a sharp sell-off. A late recovery cut the Nasdaq 100's fall from 4.4% to 0.6%, but gold… (2026-11-25)
+
+## Swing Intelligence lessons
+
+- [Swing Intelligence: free video lessons](https://markets.khodakhah.net/swing-intelligence.html): Free video lessons on Swing Intelligence, a TradingView indicator and strategy: a one-minute trailer, the setup, and a path for each script.
+- [Swing Intelligence indicator: free video lessons](https://markets.khodakhah.net/swing-intelligence-indicator.html): Free video lessons on the Swing Intelligence indicator for TradingView: the signals, the structure around them, the trade plan and panel, and alerts.
+- [Swing Intelligence strategy: free video lessons](https://markets.khodakhah.net/swing-intelligence-strategy.html): Free video lessons on the Swing Intelligence strategy for TradingView: how it turns the signals into trades, every setting, and how to read the Strategy Tester.
+
+## About and archive
+
+- [Archive: every analysis, newest first](https://markets.khodakhah.net/archive.html): Every daily analysis and weekly review of gold, silver, Bitcoin and US stocks, newest first.
+- [About Swing Intelligence Markets: the author and the method](https://markets.khodakhah.net/about.html): Who is behind Swing Intelligence Markets, how K1 makes the daily analysis and tests every idea, the sources we use, and what we do and do not do.
+- [RSS feed of every note](https://markets.khodakhah.net/feed.xml)
+- [Sitemap](https://markets.khodakhah.net/sitemap.xml)
