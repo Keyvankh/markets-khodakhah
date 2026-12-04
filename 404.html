@@ -219,7 +219,7 @@ document.querySelectorAll(".share").forEach(row=>{
 </script>
 <div id="k1c" class="k1c" role="region" aria-label="Analytics choice" hidden>
 <p>May we use Google Analytics to count visits and see which pages are read? It sets cookies only if you allow it.
-No ads, and no selling of data. <a href="https://policies.google.com/technologies/partner-sites">How Google uses this data</a></p>
+No ads, and no selling of data. <a href="https://policies.google.com/technologies/partner-sites">How Google uses this data</a> Page views are also counted without cookies by GoatCounter, which keeps no personal data.</p>
 <div class="k1c-b"><button type="button" data-k1c="yes">Allow</button><button type="button" data-k1c="no">No thanks</button></div>
 </div>
 <style>
@@ -241,5 +241,5 @@ document.querySelectorAll('[data-k1c-open]').forEach(function(a){a.addEventListe
  e.preventDefault();b.hidden=false;b.querySelector('button').focus();});});
 })();
 </script>
-</body>
+<script data-goatcounter="https://swingintelligence.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body>
 </html>
