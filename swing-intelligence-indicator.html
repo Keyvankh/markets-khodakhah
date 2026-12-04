@@ -26,7 +26,7 @@
    PICTURE: a range map of four markets on Swing Intelligence's premium / equilibrium / discount zones.
    COLOUR and TYPE: ice ground, deep ink, one hot pink accent; zones in red, grey and teal. Space Grotesk + Inter.
    LAYOUT: ink masthead, hero finding left with the range map right, a figures strip, a 720px reading column. */
-:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--paper:light-dark(#f4fbfd,#0b2d3b);--ink:light-dark(#06222e,#e3f3f8);
+:root{color-scheme:dark;--bg:light-dark(#dff1f7,#06222e);--paper:light-dark(#f4fbfd,#0b2d3b);--ink:light-dark(#06222e,#e3f3f8);
 --mute:light-dark(#3d5866,#9fbfcb);--line:light-dark(#b9d6e0,#1e4a5b);--acc:#ff2e7e;--prem:#d64550;--eq:#8a97a3;--disc:#129b86;
 --up:light-dark(#0b7a69,#3fd0b5);--dn:light-dark(#c0313f,#ff7d89)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -83,7 +83,7 @@ th{font-weight:600;font-size:13px;color:var(--mute)}
 .src{font-size:12.5px;color:var(--mute);margin:6px 0 0}
 .chart .fig{min-height:360px}
 .tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:12.5px;line-height:1.45;padding:7px 9px;border-radius:8px;white-space:nowrap;display:none;z-index:2}
-.about{background:#06222e;color:#e3f3f8;margin-top:64px}
+.about{background:var(--paper);color:var(--ink);border-block:1px solid var(--line);margin-top:64px}
 .about .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
 .about h2{font-size:28px;color:#fff}.about a{color:#fff}
 .paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:0 0 56px}.paths a,.paths div{display:block;padding:22px 24px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink)}.paths a:hover{border-color:var(--mute)}.paths b{display:block;font-size:22px;margin-bottom:6px}.paths span{display:block;color:var(--mute);font-size:15px;line-height:1.5}.paths .n{margin-top:10px;font-size:14px}.lesson{margin:0 0 56px}.lesson video{display:block;width:100%;border-radius:12px;background:#0e1117;aspect-ratio:16/9}.lesson .len{font-size:14px;color:var(--mute);margin:-6px 0 12px}
@@ -96,6 +96,32 @@ footer{padding:28px max(5vw,16px);font-size:13px;color:var(--mute)}
 @media(max-width:900px){.hero .wrap,.hero .wrap.two,.about .wrap{grid-template-columns:minmax(0,1fr)}.figs .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}.kf:nth-child(4){border:0}.kf:nth-child(3n+1){padding-inline-start:0}}
 @media(max-width:600px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.kf{border:0;padding-inline-start:0}table{font-size:13px}.chart{padding:12px 8px 8px}.chart .fig{min-height:300px}}
 @media(prefers-reduced-motion:no-preference){.dot{transition:transform .6s ease}}
+/* VERSION 2 (O117, owner 4 Dec 17:11-17:18 "max wow", "ok do it"): dark by default like khodakhah.net; motion that
+   shows the data (ticker, range map, radar sweep, candles swept in, chart steps, forecast paths, call dials); every
+   number stays text in the page; motion only with prefers-reduced-motion: no-preference. */
+.prog{position:fixed;top:0;left:0;right:0;height:3px;background:var(--acc);transform-origin:left;transform:scaleX(0);z-index:30;pointer-events:none}
+.tick{overflow:hidden;background:var(--paper);border-bottom:1px solid var(--line);font-size:13.5px;height:38px}.mq{display:flex;width:max-content}.mqs{display:flex;align-items:center;height:38px}
+.ti{display:inline-flex;gap:8px;align-items:baseline;padding:0 22px;border-right:1px solid var(--line);white-space:nowrap}.ti span{color:var(--mute)}.ti b{font-variant-numeric:tabular-nums}.ti i{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums}.tl b{color:var(--acc)}
+.stat{font:700 54px/1 "Space Grotesk",Inter,sans-serif;color:var(--acc);letter-spacing:-.02em;margin:6px 0 10px}
+.nextband{border-bottom:1px solid var(--line)}.nextband h2{font-size:clamp(28px,3.4vw,40px);margin:0 0 20px}.fxr{position:absolute;opacity:0;pointer-events:none}.fxtabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.fxt{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line);cursor:pointer;font-weight:600;font-size:14px}.fxt:hover{border-color:var(--acc)}
+.fxp{display:none;flex-wrap:wrap;gap:24px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px}.fxs{flex:999 1 460px}.fxs svg{display:block;width:100%;height:auto}.fxl{flex:1 1 260px;display:flex;flex-direction:column;gap:10px}.fxl p{margin:0}
+.fpr{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 14px;border:1px solid var(--line);border-radius:10px;line-height:1.35}.fpr i{width:10px;height:10px;border-radius:50%}.fpo{font-size:20px;font-variant-numeric:tabular-nums}.fpr:hover{border-color:var(--acc)}
+.pth{transition:opacity .25s}.fc:has(.r1:hover) .pth:not(.p1),.fc:has(.r2:hover) .pth:not(.p2),.fc:has(.r3:hover) .pth:not(.p3),.fc:has(.r4:hover) .pth:not(.p4){opacity:.12}
+.gauges{display:flex;flex-wrap:wrap;gap:14px}.gauge{flex:1 1 250px;display:flex;gap:14px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}.gauge svg{width:116px;flex:none}.gauge p{margin:0}.callsh{margin:28px 0 12px;font-size:20px}
+.csteps{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 8px}.csteps button,.rtog button{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 13px Inter,system-ui,sans-serif;cursor:pointer}.csteps button:hover,.rtog button:hover{border-color:var(--acc)}.csteps button[aria-pressed=true],.rtog button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#06222e}
+.cnote{min-height:1.6em;font-size:14.5px;margin:0 0 6px}.rtog{display:flex;gap:6px;margin:6px 0 4px}.fig .scan{position:absolute;top:0;bottom:8%;width:2px;left:0;background:var(--acc);box-shadow:0 0 16px 3px rgba(255,46,126,.5);opacity:0;pointer-events:none}
+.paths a,.hub article,.newres,.gauge,.fpr{transition:transform .3s ease,border-color .3s ease}.paths a:hover,.newres:hover{transform:translateY(-4px)}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}@keyframes sweep{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}@keyframes scan{0%{left:0;opacity:0}8%,90%{opacity:1}100%{left:calc(100% - 190px);opacity:0}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes gauge{from{stroke-dasharray:0 100}}@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes ping{0%{opacity:.9;transform:scale(.8)}100%{opacity:0;transform:scale(3)}}@keyframes glide{from{transform:translateX(var(--dx))}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes flash{0%{opacity:.85;transform:scale(.4)}20%{opacity:0;transform:scale(1.8)}100%{opacity:0}}
+.fig.pre .cndl{clip-path:inset(0 100% 0 0)}
+@media(prefers-reduced-motion:no-preference){
+.hero .kick,.hero h1,.hero .stand,.hero .by,.hero .share,.newres,.rmap{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.hero h1{animation-delay:.08s}.rmap{animation-delay:.12s}.hero .stand{animation-delay:.16s}.hero .by,.hero .share{animation-delay:.24s}.newres{animation-delay:.32s}
+.mq{animation:mq 80s linear infinite}.tick:hover .mq{animation-play-state:paused}.fig.play .cndl{animation:sweep 2.6s cubic-bezier(.45,0,.2,1) both}.fig.play .scan{animation:scan 2.6s cubic-bezier(.45,0,.2,1) both}
+.dr{stroke-dasharray:1;animation:draw 1.4s cubic-bezier(.3,.6,.2,1) both}.gz{animation:gauge 1.8s cubic-bezier(.2,.8,.2,1) both}.ping,.rpulse{transform-box:fill-box;transform-origin:center;animation:ping 2.4s ease-out 2s infinite both}
+.intro .rdot{animation:glide 1.4s cubic-bezier(.2,.8,.2,1) both}.intro .rseg{transform-box:fill-box;transform-origin:left;animation:grow 1.1s cubic-bezier(.2,.8,.2,1) both}.spin{animation:spin 4s linear infinite}.flash{transform-box:fill-box;transform-origin:center;animation:flash 4s linear infinite}
+@supports(animation-timeline:view()){article h2,.chart,.brief,.fbook,.glance,.falls,.hub article,.gauge,.fxp{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 35%}.prog{animation:grow linear both;animation-timeline:scroll(root)}}}
 </style>
 <script id="k1-consent">
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
@@ -119,8 +145,10 @@ if(W.k1ConsentGet()==='yes')W.k1Analytics(true);
 </script>
 </head>
 <body>
+<div class="prog" aria-hidden="true"></div>
 <header class="mast"><div class="wrap"><a class="brandmark" href="/" aria-label="Swing Intelligence Markets, home"><img src="/brand/si-mark.svg" alt="" width="38" height="38"><span><b>Swing Intelligence</b> Markets</span></a>
 <nav aria-label="Site"><a href="https://khodakhah.net/">Home</a><a href="/">Latest</a><a href="/forecasts.html">Forecasts</a><a href="/archive.html">Archive</a><a href="/research/">Research</a><a href="/valuation.html">Valuation</a><a href="/swing-intelligence.html">Swing Intelligence</a><a href="/swing-intelligence-indicator.html">Indicator</a><a href="/swing-intelligence-strategy.html">Strategy</a><a href="#about">About</a></nav></div></header>
+<div class="tick" role="region" aria-label="Markets at Fri 4 Dec, 15:20 UK"><div class="mq"><div class="mqs"><span class="ti tl"><b>Markets</b> · Fri 4 Dec, 15:20 UK</span><span class="ti"><span>S&amp;P 500</span><b>7,351.69</b><i class="dn">-0.73%</i></span><span class="ti"><span>Dow</span><b>51,143.43</b><i class="dn">-0.03%</i></span><span class="ti"><span>FTSE 100</span><b>10,996.36</b><i class="up">+0.6%</i></span><span class="ti"><span>US 10-year</span><b>5.036%</b><i class="dn">-6 bp</i></span><span class="ti"><span>Dollar index</span><b>104.70</b><i class="dn">-0.3%</i></span><span class="ti"><span>Gold</span><b>$3,705.28</b><i class="dn">-0.7%</i></span><span class="ti"><span>Silver</span><b>$44.97</b><i class="dn">-2.0%</i></span><span class="ti"><span>Brent</span><b>$90.76</b><i class="dn">-2.3%</i></span><span class="ti"><span>Bitcoin</span><b>$52,274</b><i class="dn">-1.1%</i></span><span class="ti"><span>VIX</span><b>20.07</b><i class="up">+8.7%</i></span></div><div class="mqs" aria-hidden="true"><span class="ti tl"><b>Markets</b> · Fri 4 Dec, 15:20 UK</span><span class="ti"><span>S&amp;P 500</span><b>7,351.69</b><i class="dn">-0.73%</i></span><span class="ti"><span>Dow</span><b>51,143.43</b><i class="dn">-0.03%</i></span><span class="ti"><span>FTSE 100</span><b>10,996.36</b><i class="up">+0.6%</i></span><span class="ti"><span>US 10-year</span><b>5.036%</b><i class="dn">-6 bp</i></span><span class="ti"><span>Dollar index</span><b>104.70</b><i class="dn">-0.3%</i></span><span class="ti"><span>Gold</span><b>$3,705.28</b><i class="dn">-0.7%</i></span><span class="ti"><span>Silver</span><b>$44.97</b><i class="dn">-2.0%</i></span><span class="ti"><span>Brent</span><b>$90.76</b><i class="dn">-2.3%</i></span><span class="ti"><span>Bitcoin</span><b>$52,274</b><i class="dn">-1.1%</i></span><span class="ti"><span>VIX</span><b>20.07</b><i class="up">+8.7%</i></span></div></div></div>
 
 <section class="hero band" id="top"><div class="wrap"><div><p class="kick"><b>Swing Intelligence</b> · the indicator</p><h1>The indicator, explained on video</h1><p class="stand">What Swing Intelligence draws on a TradingView chart and how to read it: confirmed signals, the structure around them, the plan that comes with each signal, and alerts.</p><p class="by">4 lessons here · more are added as they are made</p><div class="share" role="group" aria-label="Share"><span>Share</span><button type="button" class="sh-native" data-url="https://markets.khodakhah.net/swing-intelligence-indicator.html" data-title="The Swing Intelligence indicator, explained on video" hidden><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>Share</button><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fmarkets.khodakhah.net%2Fswing-intelligence-indicator.html" target="_blank" rel="noopener" aria-label="Share on LinkedIn">LinkedIn</a><a href="https://x.com/intent/tweet?url=https%3A%2F%2Fmarkets.khodakhah.net%2Fswing-intelligence-indicator.html&amp;text=The%20Swing%20Intelligence%20indicator%2C%20explained%20on%20video" target="_blank" rel="noopener" aria-label="Share on X">X</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmarkets.khodakhah.net%2Fswing-intelligence-indicator.html" target="_blank" rel="noopener" aria-label="Share on Facebook">Facebook</a><a href="https://wa.me/?text=The%20Swing%20Intelligence%20indicator%2C%20explained%20on%20video%20https%3A%2F%2Fmarkets.khodakhah.net%2Fswing-intelligence-indicator.html" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp</a><a href="https://t.me/share/url?url=https%3A%2F%2Fmarkets.khodakhah.net%2Fswing-intelligence-indicator.html&amp;text=The%20Swing%20Intelligence%20indicator%2C%20explained%20on%20video" target="_blank" rel="noopener" aria-label="Share on Telegram">Telegram</a><a href="mailto:?subject=The%20Swing%20Intelligence%20indicator%2C%20explained%20on%20video&amp;body=https%3A%2F%2Fmarkets.khodakhah.net%2Fswing-intelligence-indicator.html" aria-label="Share on Email">Email</a><button type="button" class="sh-copy" data-url="https://markets.khodakhah.net/swing-intelligence-indicator.html">Copy link</button></div></div></div></section>
 
@@ -148,23 +176,90 @@ const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim
 const fmt=(v,dp)=>v.toLocaleString("en-GB",{minimumFractionDigits:dp,maximumFractionDigits:dp});
 const day=t=>new Date(t*1000+43200000).toLocaleDateString("en-GB",{day:"numeric",month:"short",timeZone:"UTC"});
 
+const MOTION=matchMedia("(prefers-reduced-motion: no-preference)").matches;
+const ZSEG=[["disc",0,.1875,"Discount"],["eq",.4375,.5625,"Equilibrium"],["prem",.8125,1,"Premium"]];
+const zpos=f=>f<0?"just below the discount zone":f<=.1875?"in the discount zone":f<.4375?"between discount and equilibrium":f<=.5625?"at equilibrium":f<.8125?"between equilibrium and premium":f<=1?"in the premium zone":"above the premium zone";
+let rmView="radar";
 function rangeMap(el){
+  const fig=el.closest("figure");
+  if(fig&&!fig.querySelector(".rtog")){const t=document.createElement("div");t.className="rtog";t.setAttribute("role","group");t.setAttribute("aria-label","View");
+    t.innerHTML='<button type="button" data-v="radar">Radar</button><button type="button" data-v="bars">Bars</button>';
+    fig.insertBefore(t,el);t.addEventListener("click",e=>{const v=e.target.dataset&&e.target.dataset.v;if(v){rmView=v;first=true;rangeMap(el)}});}
+  if(fig) fig.querySelectorAll(".rtog button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.v===rmView)));
+  const intro=MOTION&&first; first=false;
+  if(rmView==="radar") radar(el,intro); else bars(el,intro);
+  if(intro){el.classList.add("intro");clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove("intro"),2600);}
+}
+let first=true;
+function bars(el,intro){
   const rowH=58, top=30, H=top+RMAP.length*rowH+6;
   el.style.height=H+"px"; el.style.minHeight=H+"px";
   const W=el.clientWidth,narrow=W<460,x0=8,x1=W-8;
-  const X=f=>x0+(x1-x0)*f, seg=[["disc",0,.1875,"Discount"],["eq",.4375,.5625,"Equilibrium"],["prem",.8125,1,"Premium"]];
+  const X=f=>x0+(x1-x0)*f;
   let s="";
-  seg.forEach(([k,a,b,n])=>{s+=`<text x="${(X(a)+X(b))/2}" y="14" font-size="12.5" font-weight="600" text-anchor="middle" fill="${css("--mute")}">${n}</text>`;
+  ZSEG.forEach(([k,a,b,n])=>{s+=`<text x="${(X(a)+X(b))/2}" y="14" font-size="12.5" font-weight="600" text-anchor="middle" fill="${css("--mute")}">${n}</text>`;
     s+=`<line x1="${X(a)}" x2="${X(b)}" y1="21" y2="21" stroke="${css("--"+k)}" stroke-width="3" stroke-linecap="round"/>`;});
   RMAP.forEach((r,i)=>{
-    const y=top+i*rowH+24, lo=r.z.disc[0], hi=r.z.prem[1], f=(r.p-lo)/(hi-lo), fc=Math.max(-.03,Math.min(1.02,f));
-    const pos=f<0?"just below the discount zone":f<=.1875?"in the discount zone":f<.4375?"between discount and equilibrium":f<=.5625?"at equilibrium":f<.8125?"between equilibrium and premium":"in the premium zone";
-    s+=`<text x="${x0}" y="${y-9}" font-size="${narrow?13:14}" fill="${css("--ink")}"><tspan font-weight="600">${esc(narrow?r.n.replace("Nasdaq 100 fund (QQQ)","QQQ"):r.n)}</tspan><tspan fill="${css("--mute")}"> · ${esc(pos)}</tspan></text>`;
+    const y=top+i*rowH+24, lo=r.z.disc[0], hi=r.z.prem[1], f=(r.p-lo)/(hi-lo), fc=Math.max(0,Math.min(1,f));
+    s+=`<text x="${x0}" y="${y-9}" font-size="${narrow?13:14}" fill="${css("--ink")}"><tspan font-weight="600">${esc(narrow?r.n.replace("Nasdaq 100 fund (QQQ)","QQQ"):r.n)}</tspan><tspan fill="${css("--mute")}"> · ${esc(zpos(f))}</tspan></text>`;
     s+=`<rect x="${x0}" y="${y}" width="${x1-x0}" height="10" rx="5" fill="${css("--line")}" opacity=".55"/>`;
-    seg.forEach(([k,a,b])=>{s+=`<rect x="${X(a)}" y="${y}" width="${X(b)-X(a)}" height="10" rx="3" fill="${css("--"+k)}" opacity=".8"/>`});
-    s+=`<circle class="dot" cx="${X(fc)}" cy="${y+5}" r="8" fill="${css("--acc")}" stroke="${css("--paper")}" stroke-width="3"/>`;
+    ZSEG.forEach(([k,a,b])=>{s+=`<rect class="rseg" style="animation-delay:${.15+i*.1}s" x="${X(a)}" y="${y}" width="${X(b)-X(a)}" height="10" rx="3" fill="${css("--"+k)}" opacity=".8"/>`});
+    s+=`<circle class="rpulse" cx="${X(fc)}" cy="${y+5}" r="8" fill="none" stroke="${css("--acc")}" stroke-width="2"/>`;
+    s+=`<circle class="dot rdot" style="--dx:${(x0-X(fc)).toFixed(1)}px;animation-delay:${.3+i*.1}s" cx="${X(fc)}" cy="${y+5}" r="8" fill="${css("--acc")}" stroke="${css("--paper")}" stroke-width="3"/>`;
   });
   el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}">${s}</svg>`;
+}
+function radar(el,intro){
+  const W=el.clientWidth, S=Math.min(W,440), H=S+RMAP.length*24+14;
+  el.style.height=H+"px"; el.style.minHeight=H+"px";
+  const C=W/2, cy=S/2, R=S/2-58, ink=css("--ink"), mute=css("--mute"), acc=css("--acc");
+  let s=`<defs><linearGradient id="rbeam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${acc}" stop-opacity="0"/><stop offset="1" stop-color="${acc}" stop-opacity=".32"/></linearGradient></defs>`;
+  [["prem",.8125,1],["eq",.4375,.5625],["disc",0,.1875]].forEach(([k,a,b])=>{
+    s+=a===0?`<circle cx="${C}" cy="${cy}" r="${R*b}" fill="${css("--"+k)}" opacity=".24"/>`:`<circle cx="${C}" cy="${cy}" r="${R*(a+b)/2}" fill="none" stroke="${css("--"+k)}" stroke-width="${R*(b-a)}" opacity=".24"/>`;});
+  [.25,.5,.75,1].forEach(q=>{s+=`<circle cx="${C}" cy="${cy}" r="${R*q}" fill="none" stroke="${css("--line")}" stroke-dasharray="2 4"/>`});
+  ZSEG.forEach(([k,a,b,n])=>{s+=`<text x="${C-6}" y="${cy-R*b+12}" font-size="10" font-weight="700" letter-spacing="1.2" text-anchor="end" fill="${css("--"+k)}">${n.toUpperCase()}</text>`});
+  s+=`<circle cx="${C}" cy="${cy}" r="3" fill="${mute}"/>`;
+  let blips="", list="";
+  RMAP.forEach((r,i)=>{
+    const ang=(i*360/RMAP.length)*Math.PI/180, lo=r.z.disc[0], hi=r.z.prem[1], f=(r.p-lo)/(hi-lo), fc=Math.max(0,Math.min(1,f));
+    const ex=C+R*Math.sin(ang), ey=cy-R*Math.cos(ang), x=C+R*fc*Math.sin(ang), y=cy-R*fc*Math.cos(ang);
+    const lx=C+(R+16)*Math.sin(ang), ly=cy-(R+16)*Math.cos(ang), anc=Math.abs(Math.sin(ang))<.3?"middle":Math.sin(ang)>0?"start":"end";
+    const nm=r.n.replace("Nasdaq 100 fund (QQQ)","Nasdaq 100"), dp=r.p>=1000?0:2;
+    s+=`<line x1="${C}" y1="${cy}" x2="${ex}" y2="${ey}" stroke="${css("--line")}"/>`;
+    s+=`<text x="${lx}" y="${ly+(Math.cos(ang)>.5?-2:Math.cos(ang)<-.5?12:4)}" font-size="13" font-weight="600" text-anchor="${anc}" fill="${ink}">${esc(nm)}</text>`;
+    const delay=(((i*360/RMAP.length)-40+360)%360)/360*4;
+    blips+=`<circle class="flash" style="animation-delay:${delay.toFixed(2)}s" cx="${x}" cy="${y}" r="15" fill="${acc}" opacity="0"/><circle cx="${x}" cy="${y}" r="6.5" fill="${acc}" stroke="${css("--paper")}" stroke-width="2"/>`;
+    list+=`<text x="${C}" y="${S+10+i*24}" font-size="13" text-anchor="middle" fill="${mute}"><tspan font-weight="600" fill="${ink}">${esc(nm)} ${fmt(r.p,dp)}</tspan> · ${esc(zpos(f))}</text>`;
+  });
+  const a2=40*Math.PI/180, bx=C+R*Math.sin(a2), by=cy-R*Math.cos(a2);
+  s+=MOTION?`<g class="spin" style="transform-origin:${C}px ${cy}px"><path d="M${C} ${cy}L${C} ${cy-R}A${R} ${R} 0 0 1 ${bx} ${by}Z" fill="url(#rbeam)"/><line x1="${C}" y1="${cy}" x2="${bx}" y2="${by}" stroke="${acc}" stroke-width="2"/></g>`:"";
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" aria-hidden="true">${s}${blips}${list}</svg>`;
+}
+
+function steps(d){                       // the chart's own story, worked out from its candles (O117 version 2)
+  const b=d.bars, n=b.c.length, dp=d.dp||0; if(!n) return [{t:"All"}];
+  let hi=0, lo=0; for(let i=1;i<n;i++){if(b.h[i]>b.h[hi])hi=i; if(b.l[i]<b.l[lo])lo=i;}
+  const pc=(x,y)=>fmt(Math.abs(x/y-1)*100,0), last=n-1, chg=n>1?(b.c[last]/b.c[last-1]-1)*100:0;
+  const lo0=d.z.disc[0], hi0=d.z.prem[1], f=(b.c[last]-lo0)/(hi0-lo0);
+  return [{t:"All",x:"Every daily candle in view. Hover for each day's prices."},
+    {t:"High",a:Math.max(0,hi-2),b:Math.min(last,hi+2),x:`High ${fmt(b.h[hi],dp)} on ${day(b.t[hi])}.`},
+    {t:"Low",a:Math.max(0,lo-2),b:Math.min(last,lo+2),x:`Low ${fmt(b.l[lo],dp)} on ${day(b.t[lo])}`+(lo>hi?`, ${pc(b.l[lo],b.h[hi])}% below the high.`:`; the high came later, ${pc(b.h[hi],b.l[lo])}% above it.`)},
+    {t:"Latest",a:Math.max(0,last-2),b:last,x:`Latest close ${fmt(b.c[last],dp)} on ${day(b.t[last])}, ${chg>=0?"+":"-"}${fmt(Math.abs(chg),2)}% on the day: ${zpos(f)}.`}];
+}
+function toolbar(el,d,st){
+  const fig=el.closest("figure"); if(!fig||fig.querySelector(".csteps")) return;
+  const bar=document.createElement("div"); bar.className="csteps"; bar.setAttribute("role","group"); bar.setAttribute("aria-label","Chart steps");
+  const note=document.createElement("p"); note.className="cnote"; note.setAttribute("aria-live","polite"); note.textContent=st[0].x;
+  st.forEach((x,i)=>{const bt=document.createElement("button"); bt.type="button"; bt.textContent=x.t; bt.setAttribute("aria-pressed",String(i===0));
+    bt.addEventListener("click",()=>{el.dataset.step=i; bar.querySelectorAll("button").forEach((y,j)=>y.setAttribute("aria-pressed",String(j===i))); note.textContent=x.x; chart(el);}); bar.appendChild(bt);});
+  fig.insertBefore(bar,el); fig.insertBefore(note,el);
+}
+function countUp(b){                     // figures count up once, then show their exact text again
+  const txt=b.textContent, m=txt.match(/^([^\d-]*)(-?[\d,]*\.?\d+)(.*)$/); if(!m) return;
+  const target=parseFloat(m[2].replace(/,/g,"")), dec=(m[2].split(".")[1]||"").length, t0=performance.now();
+  const step=now=>{const t=Math.min(1,(now-t0)/1400), e=1-Math.pow(1-t,3);
+    b.textContent=t<1?m[1]+fmt(target*e,dec)+m[3]:txt; if(t<1) requestAnimationFrame(step);};
+  requestAnimationFrame(step);
 }
 
 function chart(el){
@@ -183,9 +278,13 @@ function chart(el){
     s+=`<text x="${L-6}" y="${y+4}" font-size="11.5" text-anchor="end" fill="${mute}">${fmt(v,v<1000?(d.dp||0):0)}</text>`;}
   let lastM=-1; b.t.forEach((t,i)=>{const m=new Date(t*1000+43200000).getUTCMonth(); if(m!==lastM){lastM=m; if(i>2)
     s+=`<text x="${X(i)}" y="${H-6}" font-size="11.5" text-anchor="middle" fill="${mute}">${new Date(t*1000+43200000).toLocaleDateString("en-GB",{month:"short",timeZone:"UTC"})}</text>`;}});
+  const st=steps(d), cur=st[el.dataset.step||0]||st[0];
+  if(cur.a!==undefined) s+=`<rect x="${X(cur.a)-step/2}" y="${T}" width="${(cur.b-cur.a+1)*step}" height="${ph}" fill="${css("--acc")}" opacity=".16"/>`;
+  s+=`<g class="cndl">`;
   for(let i=0;i<n;i++){const o=b.o[i],c=b.c[i],up=c>=o,yo=Y(o),yc=Y(c),top=Math.min(yo,yc),hgt=Math.max(1,Math.abs(yc-yo));
     s+=`<line x1="${X(i)}" x2="${X(i)}" y1="${Y(b.h[i])}" y2="${Y(b.l[i])}" stroke="${ink}" stroke-width="1"/>`;
     s+=`<rect x="${X(i)-bw/2}" y="${top}" width="${bw}" height="${hgt}" fill="${up?css("--paper"):ink}" stroke="${ink}" stroke-width="1"/>`;}
+  s+=`</g>`;
   const labs=d.levels.map(v=>{const ym=(Y(v.a)+Y(v.b??v.a))/2;
     let t=v.label; if(narrow) t=t.replace(/^Resistance /,"R ").replace(/^Support /,"S ").replace(/ \(.*\)$/,"");
     return {v,ym,t};}).sort((p,q)=>p.ym-q.ym);
@@ -200,7 +299,8 @@ function chart(el){
     s+=`<text x="${W-10}" y="${Y(m)+4}" font-size="11.5" text-anchor="end" fill="${mute}">${nm}</text>`;});
   s+=`<line class="xh" x1="0" x2="0" y1="${T}" y2="${T+ph}" stroke="${css("--acc")}" stroke-width="1" visibility="hidden"/>`;
   s+=`<rect class="hit" x="${L}" y="${T}" width="${pw}" height="${ph}" fill="transparent"/>`;
-  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}">${s}</svg><div class="tip"></div>`;
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}">${s}</svg><div class="tip"></div><div class="scan" aria-hidden="true"></div>`;
+  toolbar(el,d,st);
   const svg=el.firstChild, xh=svg.querySelector(".xh"), tip=el.querySelector(".tip");
   svg.querySelector(".hit").addEventListener("pointermove",e=>{const r=svg.getBoundingClientRect(),i=Math.max(0,Math.min(n-1,Math.floor((e.clientX-r.left-L)/step)));
     xh.setAttribute("x1",X(i));xh.setAttribute("x2",X(i));xh.setAttribute("visibility","visible");const dp=d.dp;
@@ -212,6 +312,13 @@ function chart(el){
 const rm=document.getElementById("rmap"), roMap=new ResizeObserver(()=>{if(rm)rangeMap(rm)}); if(rm) roMap.observe(rm);
 const roCharts=new ResizeObserver(es=>es.forEach(e=>chart(e.target)));
 document.querySelectorAll(".fig[data-chart]").forEach(el=>roCharts.observe(el));
+if(MOTION&&"IntersectionObserver" in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting) return; io.unobserve(e.target);
+    if(e.target.matches(".fig")){e.target.classList.replace("pre","play"); setTimeout(()=>e.target.classList.remove("play"),3000);}
+    else countUp(e.target);}),{threshold:.35});
+  document.querySelectorAll(".fig[data-chart]").forEach(el=>{el.classList.add("pre"); io.observe(el);});
+  document.querySelectorAll(".kf b").forEach(b=>io.observe(b));
+}
 const mq=matchMedia("(prefers-color-scheme: dark)"), redraw=()=>{if(rm)rangeMap(rm);document.querySelectorAll(".fig[data-chart]").forEach(chart)};
 mq.addEventListener("change",redraw); new MutationObserver(redraw).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
 }
