@@ -15,7 +15,8 @@ Written by Keyvan Khodakhah, a UK trader and researcher, with K1, his own resear
 
 ## Research
 
-- [Research: in-depth reports](https://markets.khodakhah.net/research/): In-depth research on gold, silver, Bitcoin and the economy: history, scenarios and what to watch. (2026-12-04)
+- [Research: in-depth reports](https://markets.khodakhah.net/research/): In-depth research on gold, silver, Bitcoin and the economy: history, scenarios and what to watch. (2026-12-05)
+- [Bitcoin outlook update, December 2026: paths and odds to April 2027](https://markets.khodakhah.net/research/bitcoin-outlook-december-update.html): Two days after our first bitcoin outlook, the price fell to $42,000, the lower low we expected, only faster. We re-set our four paths to 2 April 2027… (2026-12-05)
 - [Take profit at the first target or hold? A 30-year backtest on gold and crypto](https://markets.khodakhah.net/research/we-tested-it-bank-profit-at-t1.html): A trade reaches its first target, then turns and gives the profit back. Would banking at the first target have been better? We tested four ways of doing it… (2026-12-04)
 - [Silver price forecast to mid-2027: four scenarios and their odds](https://markets.khodakhah.net/research/silver-to-mid-2027.html): After a 63% fall from its January record, silver is far below its trend and cheaper against gold than in almost any month since 1970, but it has not… (2026-12-03)
 - [Is bitcoin at risk from AI and quantum computing? The NSA warning explained](https://markets.khodakhah.net/research/crypto-quantum-ai-warning.html): On 3 December crypto lost $140-180 billion in a day, depending on the data source, after US agencies and eight tech companies urged a fast move to… (2026-12-03)

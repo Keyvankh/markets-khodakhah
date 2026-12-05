@@ -255,6 +255,22 @@ if(W.k1ConsentGet()==='yes')W.k1Analytics(true);
 .wy-b.dv .z{position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--mute);z-index:1}
 .wy-v{font:600 14px "Space Grotesk",Inter,sans-serif;text-align:right}
 @media(max-width:640px){.wy,.wy-when{grid-template-columns:minmax(0,1fr)}.wy-r{grid-template-columns:112px minmax(0,1fr) 54px}}
+.rf .rzn{fill:var(--acc);opacity:.9}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tile{border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;background:linear-gradient(160deg,#0c1117,#000 70%)}
+.tile b{display:block;font:600 clamp(26px,3.4vw,34px)/1.05 "Space Grotesk",Inter,sans-serif;color:var(--acc);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tile span{display:block;font-size:13.5px;line-height:1.4;color:var(--ink);margin-top:8px}
+.sh{display:grid;gap:14px}.sh-r{display:grid;grid-template-columns:200px minmax(0,1fr) 112px;gap:6px 16px;align-items:center}
+.sh-n b{display:block;font-size:14.5px}.sh-n span{font-size:12.5px;color:var(--mute)}
+.sh-t{position:relative;height:26px;background:#0b0e12;border-radius:7px}
+.sh-t .g{position:absolute;top:0;bottom:0;left:0;border:1.5px dashed var(--mute);border-radius:7px;box-sizing:border-box}
+.sh-t .v{position:absolute;top:4px;bottom:4px;left:0;border-radius:5px;transform-origin:left center}
+.sh-l{font:600 16px "Space Grotesk",Inter,sans-serif;white-space:nowrap;text-align:right}.sh-l i{font-style:normal;color:var(--mute);font-weight:400}
+.sh-l .up{color:var(--up)}.sh-l .dn{color:var(--dn)}.sh-l .eq{color:var(--mute)}
+.rf .sb-rebound{background:#00a888}.rf .sb-base{background:#338ced}.rf .sb-grind{background:#e76624}.rf .sb-collapse{background:#9887ef}
+.rf .eb{opacity:.24}.rf .ed{stroke:#000;stroke-width:2;cursor:pointer}.rf .ed:hover{stroke:var(--ink)}
+@media(max-width:640px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{padding:12px}
+.sh-r{grid-template-columns:minmax(0,1fr) auto}.sh-n{grid-column:1}.sh-l{grid-column:2;grid-row:1}.sh-t{grid-column:1/3}}
 @media(prefers-reduced-motion:reduce){.rf *{transition:none!important;animation:none!important}}
 </style><script type="application/json" id="rd">{"asof":"2026-11-27","rates":{"actual":[["2022-01",0.08],["2022-02",0.08],["2022-03",0.2],["2022-04",0.33],["2022-05",0.77],["2022-06",1.21],["2022-07",1.68],["2022-08",2.33],["2022-09",2.56],["2022-10",3.08],["2022-11",3.78],["2022-12",4.1],["2023-01",4.33],["2023-02",4.57],["2023-03",4.65],["2023-04",4.83],["2023-05",5.06],["2023-06",5.08],["2023-07",5.12],["2023-08",5.33],["2023-09",5.33],["2023-10",5.33],["2023-11",5.33],["2023-12",5.33],["2024-01",5.33],["2024-02",5.33],["2024-03",5.33],["2024-04",5.33],["2024-05",5.33],["2024-06",5.33],["2024-07",5.33],["2024-08",5.33],["2024-09",5.13],["2024-10",4.83],["2024-11",4.64],["2024-12",4.48],["2025-01",4.33],["2025-02",4.33],["2025-03",4.33],["2025-04",4.33],["2025-05",4.33],["2025-06",4.33],["2025-07",4.33],["2025-08",4.33],["2025-09",4.22],["2025-10",4.09],["2025-11",3.88],["2025-12",3.72],["2026-01",3.64],["2026-02",3.64],["2026-03",3.64],["2026-04",3.64],["2026-05",3.63],["2026-06",3.63],["2026-07",3.63],["2026-08",3.63],["2026-09",3.75],["2026-10",3.88]],"paths":[{"key":"fed","name":"Fed median, September","pts":[["2026-10",3.875],["2026-12",4.125],["2027-12",4.125]]},{"key":"gs","name":"Goldman Sachs","pts":[["2026-10",3.875],["2026-12",4.125],["2027-03",4.375],["2027-11",4.125],["2027-12",3.875]]},{"key":"jpm","name":"J.P. Morgan","pts":[["2026-10",3.875],["2026-12",4.125],["2027-01",4.375],["2027-03",4.625]]}],"futures":{"d":"2027-09","v":4.61,"label":"Futures: about 4.6% by September 2027"},"refs":[{"key":"rule","name":"Simple policy rule","v":5.15},{"key":"neutral","name":"Fed long-run rate","v":3.2}]},"cycles":[{"c":"1972-74","first":"1972-02-29","last":"1974-07-31","pp":9.6,"during":229.2,"after":8.6,"real":2.1},{"c":"1977-80","first":"1977-01-31","last":"1980-03-31","pp":13.0,"during":287.3,"after":1.3,"real":3.0},{"c":"1980-81","first":"1980-08-31","last":"1981-05-31","pp":10.1,"during":-25.7,"after":-33.6,"real":8.4},{"c":"1983-84","first":"1983-05-31","last":"1984-08-31","pp":3.0,"during":-13.0,"after":-5.1,"real":7.3},{"c":"1988-89","first":"1988-03-30","last":"1989-02-24","pp":3.25,"during":-14.9,"after":6.5,"real":4.9},{"c":"1994-95","first":"1994-02-04","last":"1995-02-01","pp":3.0,"during":-2.5,"after":9.2,"real":3.0},{"c":"1999-2000","first":"1999-06-30","last":"2000-05-16","pp":1.75,"during":3.9,"after":-0.1,"real":3.3},{"c":"2004-06","first":"2004-06-30","last":"2006-06-29","pp":4.25,"during":55.6,"after":5.5,"real":1.0},{"c":"2015-18","first":"2015-12-16","last":"2018-12-19","pp":2.25,"during":16.0,"after":19.0,"real":0.1},{"c":"2022-23","first":"2022-03-16","last":"2023-07-26","pp":5.25,"during":0.1,"after":22.7,"real":2.1},{"c":"2026","first":"2026-09-16","last":"2026-11-27","pp":0.25,"during":-15.9,"after":null,"real":null}],"nowreal":{"lo":0.2,"hi":1.0,"label":"This cycle if the Fed stops at 4.25-4.75%"},"fedmap":[{"key":"base","fed":"Two or three more hikes, then a hold","odds":45,"peak":"4.25-4.75%, last hike January to March 2027","gold":"Bottom and range","lo":3300,"hi":4100,"note":"Gold's low came in the six months before the last hike in six of ten cycles: a low between now and March fits."},{"key":"grind","fed":"A longer climb","odds":30,"peak":"4.75-5.00% or more, hikes into autumn 2027","gold":"Long grind lower","lo":3000,"hi":3600,"note":"1983-84 and 1988-89: gold fell 13-15% over cycles of 11-15 months."},{"key":"rebound","fed":"A shock stops the Fed, then cuts","odds":15,"peak":"Hikes end by early 2027, cuts by mid-2027","gold":"Fast rebound","lo":4200,"hi":5000,"note":"The biggest gains a year after a last hike (+19% after 2018, +23% after 2023) came as cuts followed."},{"key":"collapse","fed":"Inflation shock","odds":10,"peak":"Above 5.5%, real rates above 3%","gold":"1980-style collapse","lo":2600,"hi":3000,"note":"1980-81: gold fell 26% during the cycle and 34% more in the year after."}],"now":3652.3,"watch":[{"d":"2026-12-04","dd":"4 Dec","t":"US jobs report","good":"Soft wages: no talk of a half-point step","bad":"Wage growth of 3.1% or more revives it"},{"d":"2026-12-09","dd":"9 Dec","t":"Fed decision and new projections","good":"A quarter-point hike with a hint of a pause","bad":"A half-point hike, or a 2027 median above 4.5%"},{"d":"2026-12-20","dd":"Mid and late December","t":"November CPI and PCE inflation","good":"Core PCE back towards 3.0%","bad":"Core PCE rising towards 3.5%"},{"d":"2027-01-27","dd":"27 Jan","t":"Fed meeting","good":"A pause","bad":"Another hike with no hint of a pause points past March"},{"d":"2027-03-17","dd":"17 Mar","t":"Fed meeting","good":"The last hike in the base case","bad":"More hikes pencilled in for the autumn"}]}</script><script id="rf-js">
 (()=>{
@@ -449,7 +465,7 @@ outlook(box){
   s+=`<g data-fade="0.2">${zs}</g>`;
   s+=`<text class="ax" data-fade="1" x="${xn+8}" y="${Y(z[6])-6}">${narrow?"Weekly discount":"Weekly discount zone "+kk(z[6])+"-"+kk(z[5])}</text>`;
   const fp=O.fan.map(f=>`${X(T(f[0])).toFixed(1)},${Y(f[2]).toFixed(1)}`).concat(O.fan.slice().reverse().map(f=>`${X(T(f[0])).toFixed(1)},${Y(f[1]).toFixed(1)}`)).join(" ");
-  s+=`<polygon class="fan" data-fade="2.2" points="${fp}"><title>Middle half of bitcoin's paths after its 12 past crashes in a falling market, started from the 3 December price</title></polygon>`;
+  s+=`<polygon class="fan" data-fade="2.2" points="${fp}"><title>${esc(O.fan_title||"Middle half of bitcoin's paths after its 12 past crashes in a falling market, started from the 3 December price")}</title></polygon>`;
   s+=`<g data-fade="2.4"><line class="ref" x1="${xn}" x2="${xe}" y1="${Y(O.realized)}" y2="${Y(O.realized)}"/></g>`;
   const pts=Dl.map(d=>`${X(T(d[0])).toFixed(1)},${Y(d[1]).toFixed(1)}`).join(" ");
   s+=`<polyline class="pl" data-draw="0" points="${pts}"/>`;
@@ -460,8 +476,8 @@ outlook(box){
     s+=`<path class="op os-${p.key}" data-draw="${3+i*.35}" d="${smooth(q)}"><title>${esc(p.name)}: ${p.odds}%, ${usd(p.lo)}-${usd(p.hi)} on ${dlong(O.horizon)}</title></path>`;
     s+=`<line class="orng os-${p.key}" data-draw="${4.4+i*.2}" x1="${xe+off(i)}" x2="${xe+off(i)}" y1="${Y(p.hi)}" y2="${Y(p.lo)}"><title>${esc(p.name)}: ${usd(p.lo)}-${usd(p.hi)}</title></line><circle class="of-${p.key}" data-fade="5" cx="${xe+off(i)}" cy="${Y((p.lo+p.hi)/2)}" r="4.5" style="stroke:#000;stroke-width:2"/>`});
   const xl=L+pw+(narrow?12:18), labs=spread(sc.map((p,i)=>({p,i,y:Y((p.lo+p.hi)/2)})),narrow?32:38,T0,T0+ph);
-  labs.forEach(o=>{const p=o.p;s+=`<g data-fade="${5.2+o.i*.2}"><line class="lk" x1="${xe+off(o.i)+7}" x2="${xl-4}" y1="${Y((p.lo+p.hi)/2)}" y2="${o.ly-4}"/><rect class="of-${p.key}" x="${xl}" y="${o.ly-12}" width="10" height="10" rx="2"/><text class="lab" x="${xl+15}" y="${o.ly-2}" style="font-weight:600">${narrow?esc({base:"Lower low",grind:"Grind lower",rebound:"Snap-back",collapse:"Capitulation"}[p.key]||p.name):esc(p.name)+", "+p.odds+"%"}</text><text class="lab2 num" x="${xl+15}" y="${o.ly+14}">${narrow?p.odds+"% · "+Math.round(p.lo/1000)+"-"+Math.round(p.hi/1000)+"k":usd(p.lo)+"-"+usd(p.hi)}</text></g>`});
-  s+=`<g data-fade="2.8"><circle class="nowr" cx="${xn}" cy="${Y(now[1])}" r="11"/><circle class="nowd" cx="${xn}" cy="${Y(now[1])}" r="5"/>${narrow?"":`<text class="mark" x="${xn-12}" y="${Y(now[1])+28}" text-anchor="end" style="fill:var(--ink)"><tspan font-weight="600">${usd(now[1])}</tspan><tspan class="lab2"> 3 Dec</tspan></text>`}</g>`;
+  labs.forEach(o=>{const p=o.p;s+=`<g data-fade="${5.2+o.i*.2}"><line class="lk" x1="${xe+off(o.i)+7}" x2="${xl-4}" y1="${Y((p.lo+p.hi)/2)}" y2="${o.ly-4}"/><rect class="of-${p.key}" x="${xl}" y="${o.ly-12}" width="10" height="10" rx="2"/><text class="lab" x="${xl+15}" y="${o.ly-2}" style="font-weight:600">${narrow?esc(p.short||{base:"Lower low",grind:"Grind lower",rebound:"Snap-back",collapse:"Capitulation"}[p.key]||p.name):esc(p.name)+", "+p.odds+"%"}</text><text class="lab2 num" x="${xl+15}" y="${o.ly+14}">${narrow?p.odds+"% · "+Math.round(p.lo/1000)+"-"+Math.round(p.hi/1000)+"k":usd(p.lo)+"-"+usd(p.hi)}</text></g>`});
+  s+=`<g data-fade="2.8"><circle class="nowr" cx="${xn}" cy="${Y(now[1])}" r="11"/><circle class="nowd" cx="${xn}" cy="${Y(now[1])}" r="5"/>${narrow?"":`<text class="mark" x="${xn-12}" y="${Y(now[1])+28}" text-anchor="end" style="fill:var(--ink)"><tspan font-weight="600">${usd(now[1])}</tspan><tspan class="lab2"> ${esc(O.now_label||"3 Dec")}</tspan></text>`}</g>`;
   s+=`<line class="xh" x1="0" x2="0" y1="${T0}" y2="${T0+ph}" visibility="hidden"/><circle class="xd" r="4.5" cx="0" cy="0" visibility="hidden"/><rect class="hit-h" x="${L}" y="${T0}" width="${xn-L}" height="${ph}" fill="transparent"/>`;
   box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="Bitcoin's daily closes since June 2025 and four paths to 2 April 2027 with their odds" xmlns="${NS}">${s}</svg><div class="rf-tip"></div>`+
     `<p class="rf-leg"><span><i class="sw" style="background:var(--pl)"></i>Daily close</span><span><i class="sw" style="background:var(--zd);opacity:.6"></i>Weekly range zones</span><span><i class="sw" style="background:#8b96a1;opacity:.45"></i>Past crashes, middle half, from today</span><span><i class="sw" style="background:var(--mute);height:2px"></i>Realized price, ${kk(O.realized)} (dashed)</span></p>`;
@@ -513,21 +529,21 @@ paths(box){
   let s="";for(let v=lo;v<=hi;v+=20)s+=`<line class="grid" x1="${L}" x2="${L+pw}" y1="${Y(v)}" y2="${Y(v)}"/><text class="ax" x="${L-6}" y="${Y(v)+4}" text-anchor="end">${v}</text>`;
   [0,30,60,90,120].forEach(d=>s+=`<text class="ax" x="${X(d)}" y="${T0+ph+18}" text-anchor="middle">${d}</text>`);
   s+=`<text class="ax" x="${L+pw/2}" y="${H-2}" text-anchor="middle">${narrow?"Days after the crash day":"Days after the crash-day close (crash close = 100)"}</text>`;
-  s+=`<line class="ref" x1="${L}" x2="${L+pw}" y1="${Y(100)}" y2="${Y(100)}"/><line class="grid" x1="${X(90)}" x2="${X(90)}" y1="${T0}" y2="${T0+ph}" style="stroke:var(--mute);stroke-dasharray:2 4"/>`;
+  s+=`<line class="ref" x1="${L}" x2="${L+pw}" y1="${Y(100)}" y2="${Y(100)}"/><line class="grid" x1="${X(RD.pathday||90)}" x2="${X(RD.pathday||90)}" y1="${T0}" y2="${T0+ph}" style="stroke:var(--mute);stroke-dasharray:2 4"/>`;
   const bp=Bd.map(r=>`${X(r[0]).toFixed(1)},${Y(r[3]).toFixed(1)}`).concat(Bd.slice().reverse().map(r=>`${X(r[0]).toFixed(1)},${Y(r[1]).toFixed(1)}`)).join(" ");
   s+=`<polygon class="bnd" data-fade="1.4" points="${bp}"/>`;
   P.forEach((p,i)=>{const pts=p.v.map((v,d)=>`${X(d).toFixed(1)},${Y(v).toFixed(1)}`).join(" ");s+=`<g class="eg" data-i="${i}"><polyline class="pp" data-draw="${i*.08}" points="${pts}"/><polyline class="hit" points="${pts}"/></g>`});
   const md=Bd.map(r=>`${X(r[0]).toFixed(1)},${Y(r[2]).toFixed(1)}`).join(" ");
   s+=`<polyline class="med" data-draw="1.8" points="${md}"/>`;
-  const b90=Bd[90], f=v=>`${v>=100?"+":""}${(v-100).toFixed(0)}%`, xl=L+pw+10;
-  const labs=[{c:"lm",y:Y(b90[2]),t:narrow?"Median":"Median at day 90",v:f(b90[2])},{c:"lb",y:Y(b90[3]),t:narrow?"1 in 4 above":"1 in 4 did better than",v:f(b90[3])},{c:"lb",y:Y(b90[1]),t:narrow?"1 in 4 below":"1 in 4 did worse than",v:f(b90[1])}];
-  spread(labs,narrow?30:34,T0,T0+ph).forEach((o,i)=>s+=`<g data-fade="${3+i*.2}"><circle class="${o.c==="lm"?"d90m":"d90b"}" cx="${X(90)}" cy="${o.y}" r="4.5"/><line class="lk" x1="${X(90)+6}" x2="${xl-4}" y1="${o.y}" y2="${o.ly-4}"/><rect class="sq ${o.c}" x="${xl}" y="${o.ly-12}" width="10" height="10" rx="2"/><text class="lab" x="${xl+15}" y="${o.ly-2}" style="font-weight:600">${o.t}</text><text class="lab2 num" x="${xl+15}" y="${o.ly+13}">${o.v}</text></g>`);
-  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="Bitcoin after 12 crash days in a falling market, indexed to 100, with the median and the middle half of cases" xmlns="${NS}">${s}</svg><div class="rf-tip"></div>`+
-    `<p class="rf-leg"><span><i class="sw" style="background:var(--m1);height:3px"></i>Median of 12 crashes</span><span><i class="sw" style="background:var(--m1);opacity:.35"></i>Middle half of cases</span><span><i class="sw" style="background:var(--pp);height:2px"></i>One crash (hover)</span></p>`;
+  const PD=RD.pathday||90, b90=Bd[PD], f=v=>`${v>=100?"+":""}${(v-100).toFixed(0)}%`, xl=L+pw+10;
+  const labs=[{c:"lm",y:Y(b90[2]),t:narrow?"Median":"Median at day "+PD,v:f(b90[2])},{c:"lb",y:Y(b90[3]),t:narrow?"1 in 4 above":"1 in 4 did better than",v:f(b90[3])},{c:"lb",y:Y(b90[1]),t:narrow?"1 in 4 below":"1 in 4 did worse than",v:f(b90[1])}];
+  spread(labs,narrow?30:34,T0,T0+ph).forEach((o,i)=>s+=`<g data-fade="${3+i*.2}"><circle class="${o.c==="lm"?"d90m":"d90b"}" cx="${X(PD)}" cy="${o.y}" r="4.5"/><line class="lk" x1="${X(PD)+6}" x2="${xl-4}" y1="${o.y}" y2="${o.ly-4}"/><rect class="sq ${o.c}" x="${xl}" y="${o.ly-12}" width="10" height="10" rx="2"/><text class="lab" x="${xl+15}" y="${o.ly-2}" style="font-weight:600">${o.t}</text><text class="lab2 num" x="${xl+15}" y="${o.ly+13}">${o.v}</text></g>`);
+  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="Bitcoin after ${P.length} crash days in a falling market, indexed to 100, with the median and the middle half of cases" xmlns="${NS}">${s}</svg><div class="rf-tip"></div>`+
+    `<p class="rf-leg"><span><i class="sw" style="background:var(--m1);height:3px"></i>Median of ${P.length} crashes</span><span><i class="sw" style="background:var(--m1);opacity:.35"></i>Middle half of cases</span><span><i class="sw" style="background:var(--pp);height:2px"></i>One crash (hover)</span></p>`;
   const svg=box.firstChild, tip=box.querySelector(".rf-tip");
   svg.querySelectorAll(".eg").forEach(g=>{const p=P[+g.dataset.i];
-    g.addEventListener("pointerenter",ev=>{svg.classList.add("dim");g.querySelector(".pp").classList.add("on");const r=svg.getBoundingClientRect(), v90=p.v[90], v120=p.v[p.v.length-1];
-      tipAt(box,tip,ev.clientX-r.left,ev.clientY-r.top,`<b>${dlong(p.d)}</b><br>Day 90: ${f(v90)}${p.v.length>120?` · day 120: ${f(v120)}`:""}<br>Lowest: ${f(Math.min(...p.v))}`)});
+    g.addEventListener("pointerenter",ev=>{svg.classList.add("dim");g.querySelector(".pp").classList.add("on");const r=svg.getBoundingClientRect(), v90=p.v[RD.pathday||90], v120=p.v[p.v.length-1];
+      tipAt(box,tip,ev.clientX-r.left,ev.clientY-r.top,`<b>${dlong(p.d)}</b><br>Day ${RD.pathday||90}: ${f(v90)}${p.v.length>120?` · day 120: ${f(v120)}`:""}<br>Lowest: ${f(Math.min(...p.v))}`)});
     g.addEventListener("pointerleave",()=>{svg.classList.remove("dim");svg.querySelectorAll(".on").forEach(x=>x.classList.remove("on"));tip.style.display="none"})});
 },
 deeper(box){
@@ -574,13 +590,50 @@ coins(box){
     el.addEventListener("pointerenter",ev=>{const r=box.getBoundingClientRect();tipAt(box,tip,ev.clientX-r.left,ev.clientY-r.top,`<b>${esc(c.c)} · ${NM[j]}</b><br>Median ${m[0]>0?"+":""}${m[0]}% · in profit ${m[1]}%<br>Typical fall while holding ${m[2]}%`)});
     el.addEventListener("pointerleave",()=>tip.style.display="none")});
 },
+tiles(box,first){
+  box.innerHTML=`<div class="tiles">`+RD.tiles.map((t,i)=>`<div class="tile" data-fade="${i*.25}"><b class="cnt" data-v="${esc(t.v)}">${esc(t.v)}</b><span>${esc(t.t)}</span></div>`).join("")+`</div>`;
+  if(!first||calm)return;
+  box.querySelectorAll(".cnt").forEach((el,i)=>{const v=el.dataset.v, m=v.match(/^([^0-9]*)([0-9][0-9,.]*)(.*)$/);if(!m||/^\s+[A-Za-z]/.test(m[3]))return;
+    const n=parseFloat(m[2].replace(/,/g,"")), dp=(m[2].split(".")[1]||"").length, comma=m[2].includes(","), t0=performance.now()+i*250;
+    const fmt=x=>{const s=x.toFixed(dp);return comma?Number(s).toLocaleString("en-GB",{minimumFractionDigits:dp,maximumFractionDigits:dp}):s};
+    const step=t=>{const k=Math.min(1,Math.max(0,(t-t0)/1100)), e=1-Math.pow(1-k,3);el.textContent=m[1]+fmt(n*e)+m[3];if(k<1)requestAnimationFrame(step);else el.textContent=v};
+    el.textContent=m[1]+fmt(0)+m[3];requestAnimationFrame(step)});
+},
+shift(box){
+  const S=RD.shift, mx=Math.max(50,...S.map(x=>Math.max(x.v1,x.v2)));
+  box.innerHTML=`<div class="sh">`+S.map((x,i)=>{const d=x.v2-x.v1, c=d>0?"up":d<0?"dn":"eq", ar=d>0?"▲":d<0?"▼":"=";
+    return `<div class="sh-r"><div class="sh-n"><b>${esc(x.name)}</b><span class="num">${usd(x.lo)}-${usd(x.hi)}</span></div>`+
+      `<div class="sh-t" title="${esc(x.name)}: ${x.v1}% on 3 Dec, ${x.v2}% on 5 Dec"><div class="g" data-fade="${.2+i*.15}" style="width:${x.v1/mx*100}%"></div><div class="v sb-${x.key}" data-grow="${.5+i*.15}" style="width:${x.v2/mx*100}%"></div></div>`+
+      `<div class="sh-l"><i>${x.v1}% →</i> <span class="${c}">${x.v2}% ${ar}</span></div></div>`}).join("")+`</div>`;
+},
+ends(box){
+  const E_=RD.ends, W=box.clientWidth, narrow=W<600, L=12, R=12, T0=narrow?40:46, H=narrow?190:200, B=34, pw=W-L-R, ph=H-T0-B, a=Math.log(22000), b=Math.log(100000);
+  const X=v=>L+(Math.log(v)-a)/(b-a)*pw, rr=narrow?7:8, kk=v=>"$"+Math.round(v/1000)+"k";
+  let s="";
+  E_.ranges.forEach((g,i)=>{const n=E_.cases.filter(c=>c.k===g.key).length, xa=X(g.lo), xb=X(g.hi), xm=(xa+xb)/2;
+    s+=`<rect class="eb of-${g.key}" data-fade="${i*.15}" x="${xa}" y="${T0}" width="${xb-xa}" height="${ph}" rx="6"/>`;
+    s+=`<text class="lab num" data-fade="${.3+i*.15}" x="${xm}" y="${T0-(narrow?8:24)}" text-anchor="middle" style="font-weight:600">${n} of ${E_.cases.length}</text>`;
+    if(!narrow)s+=`<text class="lab2" data-fade="${.3+i*.15}" x="${xm}" y="${T0-8}" text-anchor="middle">${esc(g.name)}</text>`});
+  [25000,30000,40000,50000,60000,80000,100000].forEach(v=>{if(narrow&&(v===25000||v===100000))return;s+=`<text class="ax" x="${X(v)}" y="${T0+ph+18}" text-anchor="middle">${kk(v)}</text>`});
+  const xn=X(E_.now);s+=`<line class="thr" x1="${xn}" x2="${xn}" y1="${T0}" y2="${T0+ph}"/><text class="mark" x="${xn+6}" y="${T0+14}">${esc(E_.label)}${narrow?"":" close "+usd(E_.now)}</text>`;
+  const placed=[], cs=E_.cases.slice().sort((p,q)=>p.end-q.end);
+  cs.forEach((c,i)=>{const x=X(c.end);let lv=0;while(placed.some(p=>p.lv===lv&&Math.abs(p.x-x)<rr*2.2))lv++;placed.push({x,lv});
+    const y=T0+ph-rr-6-lv*rr*2.3;
+    s+=`<circle class="ed of-${c.k}" data-fade="${1+i*.18}" data-i="${E_.cases.indexOf(c)}" cx="${x}" cy="${y}" r="${rr}"/>`});
+  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="Where ten past bitcoin crashes ended 119 days later, scaled to the 4 December close, against our four paths" xmlns="${NS}">${s}</svg><div class="rf-tip"></div>`+
+    `<p class="rf-leg">`+E_.ranges.map(g=>`<span><i class="sw sb-${g.key}"></i>${esc(g.name)} ${usd(g.lo)}-${usd(g.hi)}</span>`).join("")+`</p>`;
+  const svg=box.firstChild, tip=box.querySelector(".rf-tip");
+  svg.querySelectorAll(".ed").forEach(el=>{const c=E_.cases[+el.dataset.i];
+    el.addEventListener("pointerenter",ev=>{const r=svg.getBoundingClientRect();tipAt(box,tip,ev.clientX-r.left,ev.clientY-r.top,`<b>${dlong(c.d)}</b><br>${c.chg>=0?"+":""}${c.chg}% in ${E_.days} days<br>From ${usd(E_.now)}: ${usd(c.end)}`)});
+    el.addEventListener("pointerleave",()=>{tip.style.display="none"})});
+},
 realized(box){
   const Rz=RD.realized, W=box.clientWidth, narrow=W<600, rh=narrow?58:46, top=8, H=top+Rz.length*rh+28, LC=narrow?0:84, p0=narrow?8:LC+8, p1=W-(narrow?8:250), X=v=>p0+v/50*(p1-p0);
   let s="";for(let v=0;v<=50;v+=10)s+=`<line class="grid" x1="${X(v)}" x2="${X(v)}" y1="${top}" y2="${top+Rz.length*rh}"/><text class="ax" x="${X(v)}" y="${top+Rz.length*rh+18}" text-anchor="middle">${v?"-"+v+"%":"0"}</text>`;
   Rz.forEach((r,i)=>{const y=top+i*rh+(narrow?34:rh/2), dpt=Math.round((1-r.ratio)*100), w=X(dpt)-X(0);
     s+=narrow?`<text class="lab" x="${p0}" y="${y-14}" style="font-weight:600">${esc(r.y)} <tspan class="lab2">${dpt?`-${dpt}% · `:""}${esc(r.t)}</tspan></text>`:`<text class="lab" x="0" y="${y+5}" style="font-weight:600">${esc(r.y)}</text>`;
-    s+=r.now?`<path class="nowd" data-fade="1.4" d="M${X(0)} ${y-8}l8 8l-8 8l-8-8z"/>`:`<rect class="rz" data-grow="${i*.15}" style="transform-origin:${X(0)}px 0;transform-box:view-box" x="${X(0)}" y="${y-9}" width="${w}" height="18" rx="4"/>`;
-    if(!narrow)s+=`<text class="lab num" data-fade="${1+i*.15}" x="${(r.now?X(0)+16:X(0)+w+10)}" y="${y+5}" style="font-weight:600">${r.now?"0%":"-"+dpt+"%"}<tspan class="lab2" style="font-weight:400"> · ${esc(r.t)}${r.now?"":" · low "+dlong(r.d)}</tspan></text>`});
+    s+=r.now?(dpt?`<rect class="rz rzn" data-grow="${i*.15}" style="transform-origin:${X(0)}px 0;transform-box:view-box" x="${X(0)}" y="${y-9}" width="${w}" height="18" rx="4"/>`:"")+`<path class="nowd" data-fade="1.4" d="M${X(dpt)} ${y-8}l8 8l-8 8l-8-8z"/>`:`<rect class="rz" data-grow="${i*.15}" style="transform-origin:${X(0)}px 0;transform-box:view-box" x="${X(0)}" y="${y-9}" width="${w}" height="18" rx="4"/>`;
+    if(!narrow)s+=`<text class="lab num" data-fade="${1+i*.15}" x="${(r.now?X(0)+w+16:X(0)+w+10)}" y="${y+5}" style="font-weight:600">${dpt?"-"+dpt+"%":"0%"}<tspan class="lab2" style="font-weight:400"> · ${esc(r.t)}${r.now?"":" · low "+dlong(r.d)}</tspan></text>`});
   box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="How far bitcoin fell below its realized price in past bear markets, and December 2026" xmlns="${NS}">${s}</svg>`;
 }
 };
