@@ -16,6 +16,7 @@ Written by Keyvan Khodakhah, a UK trader and researcher, with K1, his own resear
 ## Research
 
 - [Research: in-depth reports](https://markets.khodakhah.net/research/): In-depth research on gold, silver, Bitcoin and the economy: history, scenarios and what to watch. (2026-12-05)
+- [Do 1-hour crypto trading strategies work? Six rules tested](https://markets.khodakhah.net/research/we-tested-it-one-hour-strategies.html): Six textbook trading rules on five coins, 2021 to 2026. None worked on the 1-hour chart after costs; four did on the 4-hour chart and five on the daily. (2026-12-05)
 - [Bitcoin outlook, December 2026: paths and odds to April 2027](https://markets.khodakhah.net/research/bitcoin-outlook-december-update.html): Two days after our first bitcoin outlook, the price fell to $42,000, the lower low we expected, only faster. We re-set our four paths to 2 April 2027… (2026-12-05)
 - [Take profit at the first target or hold? A 30-year backtest](https://markets.khodakhah.net/research/we-tested-it-bank-profit-at-t1.html): A trade reaches its first target, then turns and gives the profit back. Would banking at the first target have been better? We tested four ways of doing it… (2026-12-04)
 - [Silver price forecast to mid-2027: four scenarios and odds](https://markets.khodakhah.net/research/silver-to-mid-2027.html): After a 63% fall from its January record, silver is far below its trend and cheaper against gold than in almost any month since 1970, but it has not… (2026-12-03)
