@@ -6,7 +6,7 @@ Written by Keyvan Khodakhah, a UK trader and researcher, with K1, his own resear
 
 ## Market outlooks
 
-- [Market forecasts: gold, silver, Bitcoin and US stocks](https://markets.khodakhah.net/forecasts.html): Gold, silver, Bitcoin and US stock market forecasts, updated every weekday: the latest view, what could happen next and where each market sits in its range.
+- [Market forecasts: gold, silver, Bitcoin, Ether and US stocks](https://markets.khodakhah.net/forecasts.html): Gold, silver, Bitcoin, Ether and US stock forecasts, updated every weekday: the latest view, what could happen next and where each market sits in its range.
 - [Bitcoin power-law model bands](https://markets.khodakhah.net/valuation.html): Bitcoin against its power-law model and nine bands: on 3 December 2026 it closed at $52,853, 62% below the model value of $140,849. The formula, the chart…
 - [Gold price forecast and outlook: scenarios to 2027](https://markets.khodakhah.net/gold.html): Gold price forecast, updated every weekday: today's analysis, short-term scenarios, the outlook to mid-2027 from our research, and what moves the price.
 - [Silver price prediction and outlook, updated every weekday](https://markets.khodakhah.net/silver.html): Silver price outlook, updated every weekday: today's analysis, what could move the price next, where silver sits in its range, and what drives it.
@@ -15,7 +15,7 @@ Written by Keyvan Khodakhah, a UK trader and researcher, with K1, his own resear
 
 ## Research
 
-- [Research: in-depth reports](https://markets.khodakhah.net/research/): In-depth research on gold, silver, Bitcoin and the economy: history, scenarios and what to watch. (2026-12-06)
+- [Research: in-depth reports](https://markets.khodakhah.net/research/): In-depth research on gold, silver, Bitcoin, Ether and the economy: history, scenarios and what to watch. (2026-12-06)
 - [Ether price next four weeks: range, levels and odds](https://markets.khodakhah.net/research/ether-next-four-weeks.html): Ether's normal range to 3 January is about $1,124-1,769. We lean slightly lower: the 5 December low of $1,245 at 57%. Levels, events and scored calls. (2026-12-06)
 - [Do 1-hour crypto trading strategies work? Six rules tested](https://markets.khodakhah.net/research/we-tested-it-one-hour-strategies.html): Six textbook trading rules on five coins, 2021 to 2026. None worked on the 1-hour chart after costs; four did on the 4-hour chart and five on the daily. (2026-12-05)
 - [Bitcoin outlook, December 2026: paths and odds to April 2027](https://markets.khodakhah.net/research/bitcoin-outlook-december-update.html): Two days after our first bitcoin outlook, the price fell to $42,000, the lower low we expected, only faster. We re-set our four paths to 2 April 2027… (2026-12-05)
