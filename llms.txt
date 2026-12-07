@@ -7,6 +7,8 @@ Written by Keyvan Khodakhah, a UK trader and researcher, with K1, his own resear
 ## Market outlooks
 
 - [Market forecasts: gold, silver, Bitcoin, Ether and US stocks](https://markets.khodakhah.net/forecasts.html): Gold, silver, Bitcoin, Ether and US stock forecasts, updated every weekday: the latest view, what could happen next and where each market sits in its range.
+- [Privacy notice](https://markets.khodakhah.net/privacy.html): How khodakhah.net and markets.khodakhah.net handle your data: the email list, the contact form, analytics with your permission and your rights under UK law.
+- [Contact](https://markets.khodakhah.net/contact.html): Write to Keyvan Khodakhah about a market note, a research report, the Swing Intelligence indicator, a media request or a partnership.
 - [Bitcoin power-law model bands](https://markets.khodakhah.net/valuation.html): Bitcoin against its power-law model and nine bands: on 3 December 2026 it closed at $52,853, 62% below the model value of $140,849. The formula, the chart…
 - [Gold price forecast and outlook: scenarios to 2027](https://markets.khodakhah.net/gold.html): Gold price forecast, updated every weekday: today's analysis, short-term scenarios, the outlook to mid-2027 from our research, and what moves the price.
 - [Silver price prediction and outlook, updated every weekday](https://markets.khodakhah.net/silver.html): Silver price outlook, updated every weekday: today's analysis, what could move the price next, where silver sits in its range, and what drives it.
