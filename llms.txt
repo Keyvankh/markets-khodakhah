@@ -15,7 +15,8 @@ Written by Keyvan Khodakhah, a UK trader and researcher, with K1, his own resear
 
 ## Research
 
-- [Research: in-depth reports](https://markets.khodakhah.net/research/): In-depth research on gold, silver, Bitcoin, Ether and the economy: history, scenarios and what to watch. (2026-12-06)
+- [Research: in-depth reports](https://markets.khodakhah.net/research/): In-depth research on gold, silver, Bitcoin, Ether and the economy: history, scenarios and what to watch. (2026-12-07)
+- [Gold price next four weeks: range, levels and odds](https://markets.khodakhah.net/research/gold-next-four-weeks.html): Gold's normal range to 4 January is about $3,479-4,063. No edge this week: the Fed, real yields and fund selling against central-bank and index buying. (2026-12-07)
 - [Solana price next four weeks: range, levels and odds](https://markets.khodakhah.net/research/solana-next-four-weeks.html): Solana's normal range to 3 January is about $48.88-81.16. We lean slightly against a recovery to $70 (46% vs 52%). Levels, events, safety and calls. (2026-12-06)
 - [Ether price next four weeks: range, levels and odds](https://markets.khodakhah.net/research/ether-next-four-weeks.html): Ether's normal range to 3 January is about $1,124-1,769. We lean slightly lower: the 5 December low of $1,245 at 57%. Levels, events and scored calls. (2026-12-06)
 - [Do 1-hour crypto trading strategies work? Six rules tested](https://markets.khodakhah.net/research/we-tested-it-one-hour-strategies.html): Six textbook trading rules on five coins, 2021 to 2026. None worked on the 1-hour chart after costs; four did on the 4-hour chart and five on the daily. (2026-12-05)
