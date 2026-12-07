@@ -112,6 +112,7 @@ footer{padding:28px max(5vw,16px);font-size:13px;color:var(--mute)}
 .csteps{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 8px}.csteps button,.rtog button{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 13px Inter,system-ui,sans-serif;cursor:pointer}.csteps button:hover,.rtog button:hover{border-color:var(--acc)}.csteps button[aria-pressed=true],.rtog button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#06222e}
 .cnote{min-height:1.6em;font-size:14.5px;margin:0 0 6px}.rtog{display:flex;gap:6px;margin:6px 0 4px}.fig .scan{position:absolute;top:0;bottom:8%;width:2px;left:0;background:var(--acc);box-shadow:0 0 16px 3px rgba(255,46,126,.5);opacity:0;pointer-events:none}
 .paths a,.hub article,.newres,.gauge,.fpr{transition:transform .3s ease,border-color .3s ease}.paths a:hover,.newres:hover{transform:translateY(-4px)}
+.shc-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:4px 0 8px}.shc-btn{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:6px 16px;border-radius:999px;border:1px solid var(--acc);background:var(--acc);color:#fff;font:600 13.5px Inter,system-ui,sans-serif;cursor:pointer}.shc-btn:hover{filter:brightness(1.08)}.shc-btn[hidden]{display:none}dialog.shc{width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;padding:0;border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink)}dialog.shc::backdrop{background:rgba(2,16,22,.72)}.shc-in{padding:18px 18px 16px}.shc-in h3{margin:0 0 10px;font-size:19px}.shc-in img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:var(--bg);aspect-ratio:16/9}.shc-in label{display:block;font-size:13px;color:var(--mute);margin:12px 0 4px}.shc-in textarea{width:100%;box-sizing:border-box;min-height:190px;resize:vertical;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:14.5px/1.5 Inter,system-ui,sans-serif;padding:10px 12px}.shc-in textarea.shc-s{min-height:120px}.shc-n{font-size:12.5px;color:var(--mute);margin:4px 0 0}.shc-n.bad{color:var(--dn)}.shc-b{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.shc-b button,.shc-b a{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 13.5px Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer}.shc-b button:hover,.shc-b a:hover{border-color:var(--acc);color:var(--acc)}.shc-b .pri{background:var(--acc);border-color:var(--acc);color:#fff}.shc-b .pri:hover{color:#fff;filter:brightness(1.08)}.shc-b [hidden]{display:none}.shc-how{font-size:13px;color:var(--mute);margin:10px 0 0}.shc-x{float:right;border:0;background:transparent;color:var(--mute);font-size:24px;line-height:1;cursor:pointer;padding:0 4px}
 @keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}@keyframes sweep{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}@keyframes scan{0%{left:0;opacity:0}8%,90%{opacity:1}100%{left:calc(100% - 190px);opacity:0}}
 @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes gauge{from{stroke-dasharray:0 100}}@keyframes mq{to{transform:translateX(-50%)}}
 @keyframes ping{0%{opacity:.9;transform:scale(.8)}100%{opacity:0;transform:scale(3)}}@keyframes glide{from{transform:translateX(var(--dx))}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes flash{0%{opacity:.85;transform:scale(.4)}20%{opacity:0;transform:scale(1.8)}100%{opacity:0}}
@@ -522,6 +523,145 @@ if(LIVE_EL.length||LIVE_MAP.length){
     Promise.all([crypto().catch(()=>({})),metals()]).then(([c,m])=>paint(Object.assign({},c,m))).catch(()=>{});};
   tickLive(); setInterval(tickLive,60000); document.addEventListener("visibilitychange",tickLive);
 }
+
+// Share a topic (owner 7 Dec 2026 16:23 and 16:32 "the text under it ... a link for that topic"): every topic in "The
+// markets in depth" gets a button that shares its own text, the link to that topic and a picture: the market's chart
+// with its zones and levels, or a title card where the topic has no chart. Made in the visitor's browser from the
+// page itself; nothing is sent anywhere.
+const SHC_TAGS=[[/gold/i,"#Gold #XAUUSD"],[/silver/i,"#Silver #XAGUSD"],[/bitcoin|crypto/i,"#Bitcoin #Crypto"],
+  [/chip|tech/i,"#Semiconductors #TechStocks"],[/indices|s&p|nasdaq|dow/i,"#SP500 #Nasdaq"],[/stock/i,"#Stocks #WallStreet"]];
+const shcCol=(()=>{const p=document.createElement("i");p.style.display="none";document.body.appendChild(p);
+  return v=>{p.style.color="";p.style.color=v;return getComputedStyle(p).color||v;};})();
+const shcX=t=>t.replace(/https?:\/\/\S+/g,"x".repeat(23)).length;          // X counts every link as 23 characters
+function shcInfo(btn){
+  const sec=btn.closest("section.mkt"), id=btn.dataset.chart||"", d=id?DATA[id]:null, fig=sec.querySelector("figure.chart");
+  const topic=((sec.querySelector("h3")||{}).textContent||"").trim();
+  const canon=(document.querySelector('link[rel="canonical"]')||{}).href||location.href.split("#")[0], url=canon+"#"+sec.id;
+  const m=canon.match(/(\d{4})-(\d\d)-(\d\d)\.html/), dt=m?new Date(Date.UTC(+m[1],m[2]-1,+m[3])):null;
+  const date=dt?dt.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}):"";
+  const dshort=dt?dt.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}):"";
+  const tags=(SHC_TAGS.find(([r])=>r.test(topic))||[0,""])[1], end=`${tags?tags+" · ":""}Not financial advice.`;
+  const paras=[];
+  [...sec.querySelector(".txt").children].forEach(c=>{if(c.matches(".hublink")) return;
+    if(c.matches("ul,ol")) c.querySelectorAll(":scope>li").forEach(li=>paras.push("• "+li.textContent.replace(/\s+/g," ").trim()));
+    else {const t=c.textContent.replace(/\s+/g," ").trim(); if(t) paras.push(t);}});
+  // the whole text under the topic, for LinkedIn and the share menu (LinkedIn takes up to 3,000 characters)
+  const head=`${topic}${date?" · "+date:""}`, link=`Full analysis${fig?" and chart":""}: ${url}`;
+  let keep=paras.slice(), full="";
+  const mk=more=>`${head}\n\n${keep.join("\n\n")}${more?"\n\n…":""}\n\n${link}\n\n${end}`;
+  full=mk(false); while(full.length>2950&&keep.length>1){keep.pop(); full=mk(true);}
+  // a short version for X: the first sentence, up to three levels and the link, fitted to one post (280)
+  const sents=((paras[0]||"").replace(/\s*\([^()]*\)/g,"").trim().match(/.*?[.!?](?=\s|$)|.+$/g)||[]).map(x=>x.trim());
+  let first=sents[0]||"";                // a short first sentence takes the next ones while they fit
+  for(let i=1;i<sents.length&&first.length<80&&(first+" "+sents[i]).length<=160;i++) first+=" "+sents[i];
+  const cut=(t,n)=>{if(t.length<=n) return t; const k=t.lastIndexOf(";",n-1);
+    return k>=40?t.slice(0,k)+".":t.slice(0,n-1).replace(/[\s,;:]+\S*$/,"")+"…";};
+  let lv=((d&&d.levels)||[]).map(v=>v.label).slice(0,3), sent=cut(first,160);
+  const mks=()=>`${topic}${dshort?" · "+dshort:""}\n\n${sent}`+(lv.length?`\n\nLevels: ${lv.join(" · ")}`:"")+`\n\nFull analysis: ${url}\n\n${end}`;
+  let short=mks();
+  while(shcX(short)>280&&lv.length>2){lv.pop(); short=mks();}
+  if(shcX(short)>280){sent=cut(first,Math.max(60,sent.length-(shcX(short)-280))); short=mks();}
+  while(shcX(short)>280&&lv.length){lv.pop(); short=mks();}
+  const title=((fig&&fig.querySelector("figcaption b"))||{}).textContent||"", src=((fig&&fig.querySelector(".src"))||{}).textContent||"";
+  return {id,d,url,date,topic,title,full,short,src,first:paras[0]||""};
+}
+function shcWrap(g,t,w,max){const out=[];let line="";
+  t.split(/\s+/).forEach(word=>{const x=line?line+" "+word:word; if(g.measureText(x).width>w&&line){out.push(line);line=word;} else line=x;});
+  if(line) out.push(line); if(out.length>max){out.length=max; out[max-1]=out[max-1].replace(/\s*\S+$/,"")+"…";} return out;}
+async function shcPicture(info){
+  const W=1200,H=675,S=2,F="Inter,system-ui,sans-serif",G='"Space Grotesk",Inter,sans-serif',cw=1100,ch=430;
+  try{await Promise.all(["600 30px Inter","400 18px Inter",'600 44px "Space Grotesk"'].map(f=>document.fonts.load(f)));}catch(e){}
+  const cv=document.createElement("canvas"); cv.width=W*S; cv.height=H*S;
+  const g=cv.getContext("2d"); g.scale(S,S);
+  const bg=shcCol("var(--bg)"), paper=shcCol("var(--paper)"), ink=shcCol("var(--ink)"), mute=shcCol("var(--mute)"), line=shcCol("var(--line)"), acc="#ff2e7e";
+  g.fillStyle=bg; g.fillRect(0,0,W,H); g.fillStyle=acc; g.fillRect(0,0,W,6); g.textBaseline="alphabetic";
+  g.fillStyle=ink; g.font=`600 24px ${F}`; g.fillText("Swing Intelligence Markets",50,50);
+  g.fillStyle=mute; g.font=`400 20px ${F}`; g.textAlign="right"; g.fillText("markets.khodakhah.net",W-50,50); g.textAlign="left";
+  const panel=(px,py,pw,ph)=>{g.fillStyle=paper; g.strokeStyle=line; g.lineWidth=1; g.beginPath();
+    if(g.roundRect) g.roundRect(px,py,pw,ph,14); else g.rect(px,py,pw,ph); g.fill(); g.stroke();};
+  if(info.d){                                   // the market's chart, drawn again at a fixed size
+    const host=document.createElement("div");
+    host.style.cssText=`position:absolute;left:-10000px;top:0;width:${cw}px;height:${ch}px`;
+    host.dataset.chart=info.id; document.body.appendChild(host);
+    let svgTxt="";
+    try{chart(host); const sv=host.querySelector("svg"); sv.querySelectorAll(".xh,.hit").forEach(n=>n.remove());
+      sv.setAttribute("width",cw); sv.setAttribute("height",ch); sv.setAttribute("font-family",F);
+      svgTxt=new XMLSerializer().serializeToString(sv).replace(/light-dark\([^()]*\)/g,shcCol);}
+    finally{host.remove();}
+    const img=new Image(); img.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(svgTxt); await img.decode();
+    g.fillStyle=ink; g.font=`600 40px ${G}`; g.fillText(info.title,50,104);
+    const tw=g.measureText(info.title).width;
+    g.fillStyle=acc; g.font=`600 20px ${F}`; g.fillText(info.date?"· "+info.date:"",50+tw+14,104);
+    g.fillStyle=mute; g.font=`400 17px ${F}`; g.fillText("Swing Intelligence range zones and the levels in the analysis",50,134);
+    panel(50,152,W-100,ch+24); g.drawImage(img,50+(W-100-cw)/2,164,cw,ch);
+    g.fillStyle=mute; g.font=`400 14.5px ${F}`;
+    let foot=(info.src||"").replace(/\s+/g," ").trim(); while(foot&&g.measureText(foot).width>W-100) foot=foot.replace(/\s*\S+$/,"")+"…";
+    g.fillText(foot,50,H-38);
+  } else {                                      // no chart for this topic: a title card with its opening lines
+    g.fillStyle=acc; g.font=`600 22px ${F}`; g.fillText(info.date?"The markets in depth · "+info.date:"The markets in depth",50,122);
+    g.fillStyle=ink; g.font=`600 52px ${G}`; const tl=shcWrap(g,info.topic,W-100,2);
+    tl.forEach((t,i)=>g.fillText(t,50,186+i*62));
+    const y0=186+tl.length*62+10, room=H-84-y0;
+    g.font=`400 30px ${F}`; const tx=shcWrap(g,info.first.replace(/\s*\([^()]*\)/g,""),W-170,Math.floor((room-50)/46));
+    const ph=tx.length*46+44, py=y0+Math.max(0,(room-ph)/2); panel(50,py,W-100,ph);
+    g.fillStyle=ink; tx.forEach((t,i)=>g.fillText(t,85,py+54+i*46));
+    g.fillStyle=mute; g.font=`400 16px ${F}`; g.fillText("Read the full analysis and its sources at markets.khodakhah.net",50,H-38);
+  }
+  g.fillStyle=ink; g.font=`600 14.5px ${F}`; g.fillText("Information only, not financial advice.",50,H-16);
+  return await new Promise((ok,no)=>cv.toBlob(b=>b?ok(b):no(new Error("no picture")),"image/png"));
+}
+let shcDlg=null;
+function shcDialog(){
+  if(shcDlg) return shcDlg;
+  const dl=document.createElement("dialog"); dl.className="shc"; dl.setAttribute("aria-labelledby","shc-h");
+  dl.innerHTML='<div class="shc-in"><button type="button" class="shc-x" aria-label="Close">×</button><h3 id="shc-h">Share</h3>'
+    +'<img alt=""><label for="shc-t">Text for your post: the analysis under this topic and its link (you can change it)</label><textarea id="shc-t"></textarea><p class="shc-n" data-n="full" aria-live="polite"></p>'
+    +'<label for="shc-s">Short version for X (one post, 280 characters)</label><textarea id="shc-s" class="shc-s"></textarea><p class="shc-n" data-n="short" aria-live="polite"></p>'
+    +'<div class="shc-b"><button type="button" class="pri" data-a="share" hidden>Share picture and text</button><button type="button" data-a="cpimg" hidden>Copy picture</button>'
+    +'<button type="button" data-a="cptxt">Copy text</button><button type="button" data-a="cpshort">Copy short text</button><button type="button" data-a="dl">Download picture</button>'
+    +'<a data-a="li" target="_blank" rel="noopener">Post on LinkedIn</a><a data-a="x" target="_blank" rel="noopener">Post on X</a></div>'
+    +'<p class="shc-how">On a computer: press Copy picture (or Download picture), then Post on LinkedIn or Post on X: the post opens with the text in it; paste the picture into it with Ctrl+V.</p></div>';
+  document.body.appendChild(dl); shcDlg=dl;
+  const ta=dl.querySelector("#shc-t"), ts=dl.querySelector("#shc-s"), nf=dl.querySelector('[data-n="full"]'), ns=dl.querySelector('[data-n="short"]');
+  const count=()=>{const lf=ta.value.length, ls=shcX(ts.value);
+    nf.textContent=lf<=3000?`${lf.toLocaleString("en-GB")} characters (LinkedIn takes up to 3,000)`:`${lf.toLocaleString("en-GB")} characters: LinkedIn takes 3,000, shorten it by ${lf-3000}`; nf.classList.toggle("bad",lf>3000);
+    ns.textContent=ls<=280?`${ls} of X's 280 characters`:`${ls} characters: X allows 280, shorten it by ${ls-280}`; ns.classList.toggle("bad",ls>280);
+    dl.querySelector('[data-a="x"]').href="https://x.com/intent/tweet?text="+encodeURIComponent(ts.value);
+    dl.querySelector('[data-a="li"]').href="https://www.linkedin.com/feed/?shareActive=true&text="+encodeURIComponent(ta.value);};
+  ta.addEventListener("input",count); ts.addEventListener("input",count); dl._count=count;
+  dl.querySelector(".shc-x").addEventListener("click",()=>dl.close());
+  dl.addEventListener("click",e=>{if(e.target===dl) dl.close();});
+  const flash=(b,t)=>{const o=b.dataset.o||(b.dataset.o=b.textContent);b.textContent=t;setTimeout(()=>b.textContent=o,2000);};
+  const copy=(b,t,box)=>navigator.clipboard.writeText(t).then(()=>flash(b,"Copied"),()=>{box.select();flash(b,"Press Ctrl+C");});
+  dl.querySelector(".shc-b").addEventListener("click",e=>{
+    const b=e.target.closest("[data-a]"); if(!b) return; const a=b.dataset.a;
+    if(a==="cptxt") return copy(b,ta.value,ta);
+    if(a==="cpshort") return copy(b,ts.value,ts);
+    if(!dl._blob) return; const file=new File([dl._blob],dl._name,{type:"image/png"});
+    if(a==="share"){navigator.share({files:[file],text:ta.value,title:dl._title}).catch(()=>{});}
+    else if(a==="cpimg"){navigator.clipboard.write([new ClipboardItem({"image/png":dl._blob})]).then(()=>flash(b,"Picture copied"),()=>flash(b,"Not allowed here: use Download"));}
+    else if(a==="dl"){const u=URL.createObjectURL(dl._blob),l=document.createElement("a");l.href=u;l.download=dl._name;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);}
+  });
+  return dl;
+}
+document.querySelectorAll("section.mkt .shc-btn").forEach(btn=>{
+  if((btn.dataset.chart&&!DATA[btn.dataset.chart])||!window.HTMLCanvasElement||!window.HTMLDialogElement) return;
+  btn.hidden=false;
+  btn.addEventListener("click",async()=>{
+    const info=shcInfo(btn), dl=shcDialog(), im=dl.querySelector("img");
+    dl.querySelector("#shc-h").textContent="Share "+info.topic;
+    dl.querySelector("#shc-t").value=info.full; dl.querySelector("#shc-s").value=info.short; dl._count();
+    dl._blob=null; dl._title=info.topic; im.removeAttribute("src"); im.alt="Making the picture…";
+    dl._name=`${info.topic.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}-${(info.url.match(/\d{4}-\d\d-\d\d/)||[""])[0]}.png`;
+    if(!dl.open) dl.showModal();
+    try{const blob=await shcPicture(info); dl._blob=blob; const u=URL.createObjectURL(blob); im.onload=()=>URL.revokeObjectURL(u); im.src=u;
+      im.alt=info.d?`${info.title} chart with the Swing Intelligence range zones and the levels in the analysis`:`${info.topic}: title card`;
+      const f=new File([blob],dl._name,{type:"image/png"});
+      dl.querySelector('[data-a="share"]').hidden=!(navigator.canShare&&navigator.canShare({files:[f]}));
+      dl.querySelector('[data-a="cpimg"]').hidden=!(window.ClipboardItem&&navigator.clipboard&&navigator.clipboard.write);}
+    catch(e){im.alt="The picture could not be made in this browser; the text and link still work.";}
+  });
+});
 }
 
 document.querySelectorAll(".share").forEach(row=>{
