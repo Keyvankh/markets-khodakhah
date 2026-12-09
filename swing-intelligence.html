@@ -536,8 +536,10 @@ const shcX=t=>t.replace(/https?:\/\/\S+/g,"x".repeat(23)).length;          // X 
 function shcInfo(btn){
   const sec=btn.closest("section.mkt"), id=btn.dataset.chart||"", d=id?DATA[id]:null, fig=sec.querySelector("figure.chart");
   const topic=((sec.querySelector("h3")||{}).textContent||"").trim();
-  const canon=(document.querySelector('link[rel="canonical"]')||{}).href||location.href.split("#")[0], url=canon+"#"+sec.id;
-  const m=canon.match(/(\d{4})-(\d\d)-(\d\d)\.html/), dt=m?new Date(Date.UTC(+m[1],m[2]-1,+m[3])):null;
+  // the topic's own link page when the note has one (O185): X and LinkedIn then show this topic's chart, not the
+  // home or note picture (they never read the part after "#")
+  const canon=(document.querySelector('link[rel="canonical"]')||{}).href||location.href.split("#")[0], url=sec.dataset.share||canon+"#"+sec.id;
+  const m=url.match(/(\d{4})-(\d\d)-(\d\d)(?:\.html|\/|-weekly\/)/)||canon.match(/(\d{4})-(\d\d)-(\d\d)\.html/), dt=m?new Date(Date.UTC(+m[1],m[2]-1,+m[3])):null;
   const date=dt?dt.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}):"";
   const dshort=dt?dt.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}):"";
   const tags=(SHC_TAGS.find(([r])=>r.test(topic))||[0,""])[1], end=`${tags?tags+" · ":""}Not financial advice.`;
@@ -651,6 +653,9 @@ document.querySelectorAll("section.mkt .shc-btn").forEach(btn=>{
     const info=shcInfo(btn), dl=shcDialog(), im=dl.querySelector("img");
     dl.querySelector("#shc-h").textContent="Share "+info.topic;
     dl.querySelector("#shc-t").value=info.full; dl.querySelector("#shc-s").value=info.short; dl._count();
+    dl.querySelector(".shc-how").textContent=btn.closest("section.mkt").dataset.share
+      ?"Post on LinkedIn or Post on X opens the post with the text and this topic's link, and the link shows this topic's chart by itself. To post the picture instead of the link preview, press Copy picture (or Download picture) and paste it into the post with Ctrl+V."
+      :"On a computer: press Copy picture (or Download picture), then Post on LinkedIn or Post on X: the post opens with the text in it; paste the picture into it with Ctrl+V.";
     dl._blob=null; dl._title=info.topic; im.removeAttribute("src"); im.alt="Making the picture…";
     dl._name=`${info.topic.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}-${(info.url.match(/\d{4}-\d\d-\d\d/)||[""])[0]}.png`;
     if(!dl.open) dl.showModal();
