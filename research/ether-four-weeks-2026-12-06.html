@@ -461,7 +461,7 @@ const NS="http://www.w3.org/2000/svg", calm=matchMedia("(prefers-reduced-motion:
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const C=Object.assign({metal:"Gold",dp:0},RD.cfg||{});
 const nice=r=>{const e=Math.pow(10,Math.floor(Math.log10(r))),f=r/e;return (f<1.5?1:f<2.25?2:f<3.5?2.5:f<7.5?5:10)*e;}; // about six gridlines for wide ranges (bitcoin): 1, 2, 2.5, 5 x 10^k
-const usd=v=>"$"+(C.dp&&Math.abs(v-Math.round(v))>1e-9?(+v).toLocaleString("en-GB",{minimumFractionDigits:C.dp,maximumFractionDigits:C.dp}):Math.round(v).toLocaleString("en-GB")), T=s=>Date.parse(s+"T12:00:00Z");
+const usd=v=>(C.cur===undefined?"$":C.cur)+(C.dp&&Math.abs(v-Math.round(v))>1e-9?(+v).toLocaleString("en-GB",{minimumFractionDigits:C.dp,maximumFractionDigits:C.dp}):Math.round(v).toLocaleString("en-GB")), T=s=>Date.parse(s+"T12:00:00Z");
 const dlong=s=>new Date(T(s)).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
 const ORD=["collapse","grind","base","rebound"], SHORT={base:"Range",grind:"Grind",rebound:"Rebound",collapse:"Collapse"};
 function spread(items,gap,lo,hi){items.sort((a,b)=>a.y-b.y);let p=-1e9;items.forEach(it=>{it.ly=Math.max(it.y,p+gap);p=it.ly});
