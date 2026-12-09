@@ -35,6 +35,7 @@ Written by Keyvan Khodakhah, a UK trader and researcher, with K1, his own resear
 
 ## Latest analysis
 
+- [Gold and Bitcoin flat as markets brace for a Fed rise](https://markets.khodakhah.net/daily/2026-12-09.html): A quarter-point Fed rise to 4.00-4.25% is about 95% priced; the projections, the chair's tone, Broadcom's results and Nvidia's filing decide the next move.… (2026-12-09)
 - [Stocks bounce before the Fed; gold and Bitcoin slip back](https://markets.khodakhah.net/daily/2026-12-08.html): US shares ended a two-day AI sell-off as the Fed's meeting began, while softer labour costs and a wider trade deficit left yields near 5%. Gold and Bitcoin… (2026-12-08)
 - [Nasdaq slides again as Tesla and chips fall before the Fed](https://markets.khodakhah.net/daily/2026-12-07.html): Tesla's ended SpaceX talks and a Micron downgrade pulled the Nasdaq 100 down 1.6% while the Dow held flat; gold gave back an overnight jump and Bitcoin… (2026-12-07)
 - [Bitcoin loses a quarter; gold up 3.9% before the Fed](https://markets.khodakhah.net/weekly/2026-12-06.html): US payrolls fell and AI doubts returned, yet a Fed rate rise on Wednesday stays priced. The Fed's new projections and Thursday's CPI decide the next move. (2026-12-06)
@@ -46,7 +47,6 @@ Written by Keyvan Khodakhah, a UK trader and researcher, with K1, his own resear
 - [Wall Street's best week in a year as metals rebound and crypto lags](https://markets.khodakhah.net/weekly/2026-11-29.html): Nvidia's leadership U-turn lifted the S&P 500 5.6% and gold rose 3.2%, but record fund outflows kept Bitcoin near $59,000 ahead of a jobs report that will… (2026-11-29)
 - [Holiday rally fades: Nasdaq gain shrinks to 0.6% and Bitcoin slips under $59,000](https://markets.khodakhah.net/daily/2026-11-27.html): US index futures were up more than 2% before the bell, but Nvidia turned lower after the open while yields and the dollar edged up. Gold held most of its… (2026-11-27)
 - [Tariff relief lifts Europe while gold, silver and Bitcoin hold near their lows](https://markets.khodakhah.net/daily/2026-11-26.html): A milder-than-feared US tariff plan sent the DAX up 2.3% with Wall Street shut for Thanksgiving, but near-certain December rate hikes keep pressure on… (2026-11-26)
-- [Gold, Bitcoin and the Nasdaq ended the day in the bottom of their ranges](https://markets.khodakhah.net/daily/2026-11-25.html): Hot US inflation and a near-certain December Fed hike set off a sharp sell-off. A late recovery cut the Nasdaq 100's fall from 4.4% to 0.6%, but gold… (2026-11-25)
 
 ## Swing Intelligence lessons
 
