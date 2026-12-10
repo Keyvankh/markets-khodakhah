@@ -17,7 +17,9 @@ Written by Keyvan Khodakhah, a UK trader and researcher, with K1, his own resear
 
 ## Research
 
-- [Research: in-depth reports](https://markets.khodakhah.net/research/): In-depth research on gold, silver, Bitcoin, Ether and the economy: history, scenarios and what to watch. (2026-12-09)
+- [Research: in-depth reports](https://markets.khodakhah.net/research/): In-depth research on gold, silver, Bitcoin, Ether and the economy: history, scenarios and what to watch. (2026-12-10)
+- [Silver price next four weeks: range, levels and odds](https://markets.khodakhah.net/research/silver-next-four-weeks.html): Silver's normal range to 7 January is about $39.44-52.04. No edge this week: the Fed's 2027 rises against falling vault stocks and index buying. (2026-12-10)
+- [Hedera (HBAR) price next four weeks: range, levels, odds](https://markets.khodakhah.net/research/hedera-next-four-weeks.html): Hedera's normal range to 7 January is about $0.0353-0.0623. We lean against a quick return to $0.06: 23% against 34%. Levels, dates, safety, scored calls. (2026-12-10)
 - [S&P 500 next four weeks: range, levels and odds](https://markets.khodakhah.net/research/us-indices-next-four-weeks.html): The S&P 500's normal range to 6 January is about 6,862-7,634; Nasdaq 100 and Dow too. No edge this week. To 31 March a 6,500-7,500 close at 43%. Levels… (2026-12-09)
 - [Chainlink price next four weeks: range, levels and odds](https://markets.khodakhah.net/research/chainlink-next-four-weeks.html): Chainlink's normal range to 6 January is about $5.94-9.21. We lean against a quick return to $9: 20% against 33%. Levels, dates, safety, scored calls. (2026-12-09)
 - [Solana price next four weeks: range, levels and odds](https://markets.khodakhah.net/research/solana-next-four-weeks.html): Solana's normal range to 5 January is about $46.14-77.87. No edge this week. To 31 March a $40-60 range at 30%. Levels, dates, safety, scored calls. (2026-12-08)
