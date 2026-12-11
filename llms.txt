@@ -40,6 +40,7 @@ Written by Keyvan Khodakhah, a UK trader and researcher, with K1, his own resear
 
 ## Latest analysis
 
+- [Gold, silver and Bitcoin slide as dollar jumps on Fed fears](https://markets.khodakhah.net/daily/2026-12-11.html): Wall Street fell about 3% on AI funding worries and the prospect of more Fed rises; the dollar had its best day of the year, gold lost 3.9%, silver 8.2%… (2026-12-11)
 - [Gold and stocks slip as in-line CPI leaves Fed path hawkish](https://markets.khodakhah.net/daily/2026-12-10.html): November CPI matched forecasts, but yields and the dollar rose after the Fed's projections of more rises; gold fell 1.6% and the Dow 1.3%. (2026-12-10)
 - [Bitcoin nears $50,000 as stocks steady before the Fed](https://markets.khodakhah.net/daily/2026-12-09.html): Bitcoin rose about 4.6% and gold returned to its $3,800 ceiling as Wall Street erased the overnight slide; US home sales hit a 16-year low and Canada… (2026-12-09)
 - [Stocks bounce before the Fed; gold and Bitcoin slip back](https://markets.khodakhah.net/daily/2026-12-08.html): US shares ended a two-day AI sell-off as the Fed's meeting began, while softer labour costs and a wider trade deficit left yields near 5%. Gold and Bitcoin… (2026-12-08)
@@ -51,7 +52,6 @@ Written by Keyvan Khodakhah, a UK trader and researcher, with K1, his own resear
 - [US factories stay strong as price pressure eases; gold and silver bounce](https://markets.khodakhah.net/daily/2026-12-01.html): ISM manufacturing held at 55.4 with prices paid down to 70.2, and euro-area inflation slowed to 3.7%; a softer dollar lifted the metals while the Fed's 9… (2026-12-01)
 - [Stocks extend their rebound, but strong US data keep the Fed hike path in place](https://markets.khodakhah.net/daily/2026-11-30.html): The Chicago PMI jumped to 57.4 and the 10-year yield edged up to about 4.96%. Gold gave back an early jump towards $3,700 and Bitcoin slipped under… (2026-11-30)
 - [Wall Street's best week in a year as metals rebound and crypto lags](https://markets.khodakhah.net/weekly/2026-11-29.html): Nvidia's leadership U-turn lifted the S&P 500 5.6% and gold rose 3.2%, but record fund outflows kept Bitcoin near $59,000 ahead of a jobs report that will… (2026-11-29)
-- [Holiday rally fades: Nasdaq gain shrinks to 0.6% and Bitcoin slips under $59,000](https://markets.khodakhah.net/daily/2026-11-27.html): US index futures were up more than 2% before the bell, but Nvidia turned lower after the open while yields and the dollar edged up. Gold held most of its… (2026-11-27)
 
 ## Swing Intelligence lessons
 
