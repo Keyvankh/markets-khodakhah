@@ -17,9 +17,10 @@ Written by Keyvan Khodakhah, a UK trader and researcher, with K1, his own resear
 
 ## Research
 
-- [Research: in-depth reports](https://markets.khodakhah.net/research/): In-depth research on gold, silver, Bitcoin, Ether and the economy: history, scenarios and what to watch. (2026-12-13)
+- [Research: in-depth reports](https://markets.khodakhah.net/research/): In-depth research on gold, silver, Bitcoin, Ether and the economy: history, scenarios and what to watch. (2026-12-14)
+- [Gold price next four weeks: range, levels and odds](https://markets.khodakhah.net/research/gold-next-four-weeks.html): Gold's normal range to 11 January is about $3,408-4,006. No edge this week: oil, the dollar and three central banks against lower real yields. (2026-12-14)
 - [Zcash (ZEC) price next four weeks: range, levels, odds](https://markets.khodakhah.net/research/zcash-next-four-weeks.html): ZEC's normal range to 10 January is about $483-1,090. No edge near the price; $500 less likely. Levels, dates, NU8, the Orchard flaw, safety, scored calls. (2026-12-13)
-- [Gold price next four weeks: range, levels and odds](https://markets.khodakhah.net/research/gold-next-four-weeks.html): Gold's normal range to 10 January is about $3,447-4,051. No edge this week: a Fed still raising rates and a firm dollar against lower real yields. (2026-12-13)
+- [Gold four-week note of 13 December 2026 (earlier note)](https://markets.khodakhah.net/research/gold-four-weeks-2026-12-13.html): The gold note of 13 December 2026, kept unchanged as the research behind version 3 of our gold outlook. The current note has newer levels and odds. (2026-12-13)
 - [TRON (TRX) price next four weeks: range, levels, odds](https://markets.khodakhah.net/research/tron-next-four-weeks.html): TRX's normal range to 9 January is about $0.246-0.304. No edge near the price; $0.30 less likely. Levels, dates, the Binance hack, safety, scored calls. (2026-12-12)
 - [BNB price next four weeks: range, levels and odds](https://markets.khodakhah.net/research/bnb-next-four-weeks.html): BNB's normal range to 9 January is about $362-569. No edge near the price; $600 less likely. Levels, dates, Binance's hack, safety, scored calls. (2026-12-12)
 - [XRP price next four weeks: range, levels and odds](https://markets.khodakhah.net/research/xrp-next-four-weeks.html): XRP's normal range to 8 January is about $0.62-0.96. No edge this week. Levels, dates, safety, scored calls. (2026-12-11)
