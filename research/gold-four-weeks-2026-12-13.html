@@ -375,12 +375,14 @@ k1xrise linear both;animation-timeline:auto,view();animation-range:normal,entry 
 .rf .tu{stroke:var(--up);fill:var(--up)}.rf .td{stroke:var(--dn);fill:var(--dn)}.rf .tw{stroke-width:1}
 .rf .tz{opacity:.17}.rf .tz-s{fill:var(--up)}.rf .tz-r{fill:var(--dn)}
 .rf .tma{fill:none;stroke-width:1.4;opacity:.9}.rf .tma-m1{stroke:var(--m1)}.rf .tma-m2{stroke:var(--m2)}.rf .tma-m3{stroke:var(--m3)}
-.rf .ttl{stroke:var(--ink);stroke-width:1.7;stroke-dasharray:7 4}.rf .tpt{fill:var(--paper);stroke:var(--ink);stroke-width:1.6}
+.rf .ttl{stroke:var(--ink);stroke-width:1.8}.rf .ttl-c{stroke-width:1.2;stroke-dasharray:7 4}.rf .ttl-s{stroke-width:1.4}
+.rf .ttl-x{stroke-dasharray:2 4;opacity:.75}.rf .tsh{fill:var(--ink);opacity:.07;stroke:none}.rf .tpt{fill:var(--paper);stroke:var(--ink);stroke-width:1.6}
 .rf .tlab{font-size:12px;font-family:"Space Grotesk",Inter,sans-serif;font-variant-numeric:tabular-nums}.rf .tls{fill:var(--up)}.rf .tlr{fill:var(--dn)}.rf .tln{fill:var(--ink);font-weight:600}
-.rf .tmk{fill:var(--ink);font-size:11.5px}
+.rf .tmk{fill:var(--ink);font-size:12px;font-weight:600;paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
 .rf-leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--mute);margin:8px 0 0}
+.rf-cap{font-size:13px;color:var(--mute);margin:14px 0 2px;font-weight:600}
 .rf-leg i{display:inline-block;width:18px;border-top:2px solid var(--ink);vertical-align:middle;margin-right:6px}
-.rf-leg .lm1{border-color:var(--m1)}.rf-leg .lm2{border-color:var(--m2)}.rf-leg .lm3{border-color:var(--m3)}.rf-leg .ltl{border-top-style:dashed}
+.rf-leg .lm1{border-color:var(--m1)}.rf-leg .lm2{border-color:var(--m2)}.rf-leg .lm3{border-color:var(--m3)}.rf-leg .ltx{border-top-style:dotted}.rf-leg .ltc{border-top-style:dashed}.rf-leg .lsh{border-top:8px solid var(--ink);opacity:.14}
 .rf-leg .lzs{border-top:8px solid var(--up);opacity:.4}.rf-leg .lzr{border-top:8px solid var(--dn);opacity:.4}
 .odds-track{position:relative;margin-top:44px}.odds-bar{display:flex;height:54px;border-radius:10px;overflow:hidden;gap:3px}
 .odds-bar>div{display:flex;align-items:center;justify-content:center;color:#fff;font:600 19px/1 "Space Grotesk",Inter,sans-serif;transform-origin:left center}
@@ -865,36 +867,45 @@ quarter(box){
   svg.querySelector(".hit-h").addEventListener("pointerleave",()=>{xh.setAttribute("visibility","hidden");xd.setAttribute("visibility","hidden");tip.style.display="none"});
 },
 technical(box){
-  const K=RD.technical, D=K.candles, n=D.length, W=box.clientWidth, narrow=W<640, H=narrow?400:500, L=narrow?46:60, R=narrow?62:104, T0=14, B=26, pw=W-L-R, ph=H-T0-B;
-  const fut=narrow?Math.round((K.ahead||20)/2):(K.ahead||20), cw=pw/(n+fut), X=i=>L+(i+.5)*cw;
-  let lo=1/0, hi=-1/0; D.forEach(d=>{if(d[3]<lo)lo=d[3];if(d[2]>hi)hi=d[2]});
-  (K.zones||[]).forEach(z=>{lo=Math.min(lo,z[0]);hi=Math.max(hi,z[1])});
-  const pad=(hi-lo)*.06; lo-=pad; hi+=pad; const Y=v=>T0+(hi-v)/(hi-lo)*ph;
-  const seg=(i1,v1,i2,v2)=>{let a=0,b=1;const dv=v2-v1;if(dv!==0){const t1=(hi-v1)/dv,t2=(lo-v1)/dv;a=Math.max(a,Math.min(t1,t2));b=Math.min(b,Math.max(t1,t2));}else if(v1>hi||v1<lo)return null;
-    const im=n-1+fut;if(i2>im){b=Math.min(b,(im-i1)/(i2-i1))}if(a>=b)return null;return [X(i1+(i2-i1)*a),Y(v1+dv*a),X(i1+(i2-i1)*b),Y(v1+dv*b)];};
-  const xr=X(n-1)+cw/2;
-  let s=`<rect class="fut" x="${xr}" y="${T0}" width="${L+pw-xr}" height="${ph}" rx="6"/>`;
-  const step=nice((hi-lo)/6);
-  for(let v=Math.ceil(lo/step)*step;v<=hi;v+=step)s+=`<line class="grid" x1="${L}" x2="${L+pw}" y1="${Y(v)}" y2="${Y(v)}"/><text class="ax" x="${L-8}" y="${Y(v)+4}" text-anchor="end">${usd(v)}</text>`;
-  const M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];let pm=-1;
-  D.forEach((d,i)=>{const m=+d[0].slice(5,7)-1;if(m!==pm){if(pm>=0&&(!narrow||m%2===0))s+=`<line class="grid" x1="${X(i)}" x2="${X(i)}" y1="${T0+ph}" y2="${T0+ph+5}"/><text class="ax" x="${X(i)}" y="${H-6}" text-anchor="middle">${M[m]}</text>`;pm=m}});
-  (K.zones||[]).forEach(z=>{const y1=Y(z[1]),y0=Y(z[0]);s+=`<rect class="tz tz-${z[2]==="s"?"s":"r"}" x="${L}" y="${Math.min(y1,y0-3)}" width="${pw}" height="${Math.max(3,y0-y1)}"><title>${z[2]==="s"?"Support":"Resistance"}: ${usd(z[0])}${z[1]>z[0]?" to "+usd(z[1]):""}</title></rect>`});
-  const col={"20":"m1","50":"m2","200":"m3"};
-  Object.keys(K.ma||{}).forEach(k=>{let run=[];const flush=()=>{if(run.length>1)s+=`<polyline class="tma tma-${col[k]||"m1"}" points="${run.join(" ")}"/>`;run=[]};
-    K.ma[k].forEach((v,i)=>{if(v==null||v<lo||v>hi)flush();else run.push(`${X(i).toFixed(1)},${Y(v).toFixed(1)}`)});flush()});
-  const bw=Math.max(1,Math.min(7,cw*.68));
-  D.forEach((d,i)=>{const up=d[4]>=d[1],x=X(i);s+=`<line class="tw ${up?"tu":"td"}" x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${Y(d[2]).toFixed(1)}" y2="${Y(d[3]).toFixed(1)}"/><rect class="${up?"tu":"td"}" x="${(x-bw/2).toFixed(1)}" y="${Y(Math.max(d[1],d[4])).toFixed(1)}" width="${bw.toFixed(1)}" height="${Math.max(1,Math.abs(Y(d[1])-Y(d[4]))).toFixed(1)}"><title>${dlong(d[0])}: ${usd(d[4])}</title></rect>`});
-  (K.lines||[]).forEach(l=>{const g=seg(l.p[0][0],l.p[0][1],l.p[1][0],l.p[1][1]);if(g)s+=`<line class="ttl" x1="${g[0].toFixed(1)}" y1="${g[1].toFixed(1)}" x2="${g[2].toFixed(1)}" y2="${g[3].toFixed(1)}"><title>A ${esc(l.d)} line through the last two swing ${esc(l.k)}</title></line>`;
-    (l.a||[]).forEach(a=>{if(a[1]>=lo&&a[1]<=hi)s+=`<circle class="tpt" cx="${X(a[0]).toFixed(1)}" cy="${Y(a[1]).toFixed(1)}" r="3.5"/>`})});
-  (K.targets||[]).forEach(t=>{if(t[0]>lo&&t[0]<hi)s+=`<line class="ref" x1="${xr}" x2="${L+pw}" y1="${Y(t[0])}" y2="${Y(t[0])}"><title>${esc(t[1])}: measured target ${usd(t[0])}</title></line>`});
-  (K.marks||[]).forEach(m=>{if(m[0]<0||m[0]>=n)return;const d=D[m[0]],up=m[2]==="up",x=Math.max(L+40,Math.min(L+pw-40,X(m[0])));s+=`<text class="tmk" x="${x}" y="${up?Y(d[3])+16:Y(d[2])-8}" text-anchor="middle">${esc(m[1])}</text>`});
-  const last=D[n-1], labs=[{y:Y(last[4]),t:usd(last[4]),c:"tln"}];
-  const seen=new Set([labs[0].t]);   // zones that read the same at this page's decimals get one label, not three
-  (K.zones||[]).forEach(z=>{const t=usd((z[0]+z[1])/2);if(seen.has(t))return;seen.add(t);labs.push({y:Y((z[0]+z[1])/2),t:t,c:z[2]==="s"?"tls":"tlr"})});
-  spread(labs,14,T0+8,T0+ph-2).forEach(it=>{s+=`<text class="tlab ${it.c}" x="${L+pw+8}" y="${(it.ly+4).toFixed(1)}">${it.t}</text>`});
-  s+=`<circle class="now" cx="${X(n-1).toFixed(1)}" cy="${Y(last[4]).toFixed(1)}" r="4"/>`;
-  const leg=`<p class="rf-leg"><span><i class="lm1"></i>20-day average</span><span><i class="lm2"></i>50-day</span><span><i class="lm3"></i>200-day</span>${(K.lines||[]).length?'<span><i class="ltl"></i>trendline</span>':""}<span><i class="lzs"></i>support</span><span><i class="lzr"></i>resistance</span></p>`;
-  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="${esc(C.metal)}: daily candles to ${dlong(K.asof)} with averages, support and resistance zones and trendlines">${s}</svg>${leg}`;
+  // two panels from one data block: the whole chart (trend line, channel, averages, zones) and a close-up of the last
+  // candles, where the short lines and the shape can be read (owner 16 Dec 2026: "show trendlines patterns")
+  const K=RD.technical, N=K.candles.length, W=box.clientWidth, narrow=W<640, L=narrow?46:60, R=narrow?62:104, T0=14, B=26, pw=W-L-R;
+  const M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], col={"20":"m1","50":"m2","200":"m3"};
+  const panel=(off,H,zoom)=>{
+    const D=K.candles.slice(off), n=D.length, ph=H-T0-B, fut=zoom?(narrow?3:5):(narrow?Math.round((K.ahead||20)/2):(K.ahead||20)), cw=pw/(n+fut), X=i=>L+(i+.5)*cw, im=n-1+fut;
+    let lo=1/0, hi=-1/0; D.forEach(d=>{if(d[3]<lo)lo=d[3];if(d[2]>hi)hi=d[2]});
+    const r0=hi-lo, Z=(K.zones||[]).filter(z=>!zoom||(z[1]>lo-r0*.2&&z[0]<hi+r0*.2));
+    Z.forEach(z=>{lo=Math.min(lo,z[0]);hi=Math.max(hi,z[1])});
+    const pad=(hi-lo)*.06; lo-=pad; hi+=pad*((K.marks||[]).length?2.2:1); const Y=v=>T0+(hi-v)/(hi-lo)*ph;   // room for a pattern's name over its high
+    const seg=(i1,v1,i2,v2)=>{let a=0,b=1;const di=i2-i1,dv=v2-v1;
+      if(di!==0){const u=(-.5-i1)/di,w=(im-i1)/di;a=Math.max(a,Math.min(u,w));b=Math.min(b,Math.max(u,w))}else if(i1<-.5||i1>im)return null;
+      if(dv!==0){const u=(hi-v1)/dv,w=(lo-v1)/dv;a=Math.max(a,Math.min(u,w));b=Math.min(b,Math.max(u,w))}else if(v1>hi||v1<lo)return null;
+      if(a>=b)return null;return [X(i1+di*a),Y(v1+dv*a),X(i1+di*b),Y(v1+dv*b)]};
+    const xr=X(n-1)+cw/2, cid="rf-tc"+(zoom?1:0);
+    let s=`<defs><clipPath id="${cid}"><rect x="${L}" y="${T0}" width="${pw}" height="${ph}"/></clipPath></defs><rect class="fut" x="${xr}" y="${T0}" width="${L+pw-xr}" height="${ph}" rx="6"/>`;
+    const step=nice((hi-lo)/(zoom?5:6));
+    for(let v=Math.ceil(lo/step)*step;v<=hi;v+=step)s+=`<line class="grid" x1="${L}" x2="${L+pw}" y1="${Y(v)}" y2="${Y(v)}"/><text class="ax" x="${L-8}" y="${Y(v)+4}" text-anchor="end">${usd(v)}</text>`;
+    if(zoom){const ev=narrow?10:5;D.forEach((d,i)=>{if(i>0&&(n-1-i)%ev===0)s+=`<line class="grid" x1="${X(i)}" x2="${X(i)}" y1="${T0+ph}" y2="${T0+ph+5}"/><text class="ax" x="${X(i)}" y="${H-6}" text-anchor="middle">${+d[0].slice(8,10)} ${M[+d[0].slice(5,7)-1]}</text>`})}
+    else{let pm=-1;D.forEach((d,i)=>{const m=+d[0].slice(5,7)-1;if(m!==pm){if(pm>=0&&(!narrow||m%2===0))s+=`<line class="grid" x1="${X(i)}" x2="${X(i)}" y1="${T0+ph}" y2="${T0+ph+5}"/><text class="ax" x="${X(i)}" y="${H-6}" text-anchor="middle">${M[m]}</text>`;pm=m}})}
+    Z.forEach(z=>{const y1=Y(z[1]),y0=Y(z[0]);s+=`<rect class="tz tz-${z[2]==="s"?"s":"r"}" x="${L}" y="${Math.min(y1,y0-3)}" width="${pw}" height="${Math.max(3,y0-y1)}"><title>${z[2]==="s"?"Support":"Resistance"}: ${usd(z[0])}${z[1]>z[0]?" to "+usd(z[1]):""}</title></rect>`});
+    Object.keys(K.ma||{}).forEach(k=>{let run=[];const flush=()=>{if(run.length>1)s+=`<polyline class="tma tma-${col[k]||"m1"}" points="${run.join(" ")}"/>`;run=[]};
+      K.ma[k].slice(off).forEach((v,i)=>{if(v==null||v<lo||v>hi)flush();else run.push(`${X(i).toFixed(1)},${Y(v).toFixed(1)}`)});flush()});
+    (K.shapes||[]).forEach(h=>{s+=`<polygon class="tsh" clip-path="url(#${cid})" points="${h.p.map(q=>X(q[0]-off).toFixed(1)+","+Y(q[1]).toFixed(1)).join(" ")}"><title>${esc(h.n)}</title></polygon>`});
+    const bw=Math.max(1,Math.min(zoom?13:7,cw*.68));
+    D.forEach((d,i)=>{const up=d[4]>=d[1],x=X(i);s+=`<line class="tw ${up?"tu":"td"}" x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${Y(d[2]).toFixed(1)}" y2="${Y(d[3]).toFixed(1)}"/><rect class="${up?"tu":"td"}" x="${(x-bw/2).toFixed(1)}" y="${Y(Math.max(d[1],d[4])).toFixed(1)}" width="${bw.toFixed(1)}" height="${Math.max(1,Math.abs(Y(d[1])-Y(d[4]))).toFixed(1)}"><title>${dlong(d[0])}: ${usd(d[4])}</title></rect>`});
+    (K.lines||[]).forEach(l=>{const g=seg(l.p[0][0]-off,l.p[0][1],l.p[1][0]-off,l.p[1][1]);if(g)s+=`<line class="ttl${l.r==="c"?" ttl-c":l.r==="s"?" ttl-s":""}${l.x?" ttl-x":""}" x1="${g[0].toFixed(1)}" y1="${g[1].toFixed(1)}" x2="${g[2].toFixed(1)}" y2="${g[3].toFixed(1)}"><title>${esc(l.t||("A "+l.d+" line through the "+l.k))}</title></line>`;
+      (l.a||[]).forEach(a=>{const i=a[0]-off;if(i>=0&&a[1]>=lo&&a[1]<=hi)s+=`<circle class="tpt" cx="${X(i).toFixed(1)}" cy="${Y(a[1]).toFixed(1)}" r="${zoom?4:3.5}"/>`})});
+    (K.targets||[]).forEach(t=>{if(t[0]>lo&&t[0]<hi)s+=`<line class="ref" x1="${xr}" x2="${L+pw}" y1="${Y(t[0])}" y2="${Y(t[0])}"><title>${esc(t[1])}: measured target ${usd(t[0])}</title></line>`});
+    (K.marks||[]).forEach(m=>{const i=m[0]-off;if(i<0||i>=n)return;const d=D[i],up=m[2]==="up",x=Math.max(L+44,Math.min(L+pw-44,X(i)));s+=`<text class="tmk" x="${x}" y="${up?Y(d[3])+18:Y(d[2])-10}" text-anchor="middle">${esc(m[1])}</text>`});
+    const last=D[n-1], labs=[{y:Y(last[4]),t:usd(last[4]),c:"tln"}];
+    const seen=new Set([labs[0].t]);   // zones that read the same at this page's decimals get one label, not three
+    Z.forEach(z=>{const t=usd((z[0]+z[1])/2);if(seen.has(t))return;seen.add(t);labs.push({y:Y((z[0]+z[1])/2),t:t,c:z[2]==="s"?"tls":"tlr"})});
+    spread(labs,14,T0+8,T0+ph-2).forEach(it=>{s+=`<text class="tlab ${it.c}" x="${L+pw+8}" y="${(it.ly+4).toFixed(1)}">${it.t}</text>`});
+    s+=`<circle class="now" cx="${X(n-1).toFixed(1)}" cy="${Y(last[4]).toFixed(1)}" r="4"/>`;
+    return `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="${esc(C.metal)}: ${zoom?"close-up of the last "+n+" daily candles":"daily candles to "+dlong(K.asof)} with averages, support and resistance zones, trendlines and patterns">${s}</svg>`};
+  const zc=Math.min(N,Math.max(20,K.zoom||0));
+  const leg=`<p class="rf-leg"><span><i class="lm1"></i>20-day average</span><span><i class="lm2"></i>50-day</span><span><i class="lm3"></i>200-day</span>${(K.lines||[]).length?'<span><i class="ltl"></i>trendline</span>':""}${(K.lines||[]).some(l=>l.r==="c")?'<span><i class="ltc"></i>channel</span>':""}${(K.lines||[]).some(l=>l.x)?'<span><i class="ltx"></i>broken line</span>':""}${(K.shapes||[]).length?`<span><i class="lsh"></i>${esc(K.shapes[0].n)}</span>`:""}<span><i class="lzs"></i>support</span><span><i class="lzr"></i>resistance</span></p>`;
+  box.innerHTML=panel(0,narrow?340:430,false)+(K.zoom?`<p class="rf-cap">Close-up: the last ${zc} daily candles</p>`+panel(N-zc,narrow?330:390,true):"")+leg;
 },
 fourweeks(box){
   const F=RD.fourweeks, Dl=F.daily, W=box.clientWidth, narrow=W<640, H=narrow?420:520, L=narrow?44:58, R=narrow?122:262, T0=18, B=28, pw=W-L-R, ph=H-T0-B, DAY=864e5;
