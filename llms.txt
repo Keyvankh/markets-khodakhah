@@ -50,6 +50,7 @@ Written by Keyvan Khodakhah, a UK trader and researcher, with K1, his own resear
 
 ## Latest analysis
 
+- [Chips lift Nasdaq 4.4%, then Micron cools the mood](https://markets.khodakhah.net/daily/2026-12-18.html): The S&P 500 rose 3.2% as Nvidia jumped, but US yields are close to 5% and futures slipped after Micron's results. The Bank of Japan raised its rate to 1.5%. (2026-12-18)
 - [Bank of England holds as a chip rally lifts Wall Street](https://markets.khodakhah.net/daily/2026-12-17.html): A surprise 5-4 hold in London, a quarter-point ECB rise and strong US jobless claims met a second day of chip-led gains; Bitcoin and silver bounced while… (2026-12-17)
 - [Gold hits two-week low as dollar rises; chips lift Nasdaq](https://markets.khodakhah.net/daily/2026-12-16.html): Flat US retail sales and weak flash PMIs did not dent bets on a January Fed rise: the dollar climbed, gold and Bitcoin fell, and a chip rebound lifted the… (2026-12-16)
 - [Hot core PPI lifts Fed hike odds to 85% as Oracle lifts tech](https://markets.khodakhah.net/daily/2026-12-15.html): US producer prices fell 0.1% in November, but core prices rose 0.4%, twice the forecast, keeping the dollar near 106. Stocks opened higher on Oracle's… (2026-12-15)
@@ -61,7 +62,6 @@ Written by Keyvan Khodakhah, a UK trader and researcher, with K1, his own resear
 - [Stocks bounce before the Fed; gold and Bitcoin slip back](https://markets.khodakhah.net/daily/2026-12-08.html): US shares ended a two-day AI sell-off as the Fed's meeting began, while softer labour costs and a wider trade deficit left yields near 5%. Gold and Bitcoin… (2026-12-08)
 - [Nasdaq slides again as Tesla and chips fall before the Fed](https://markets.khodakhah.net/daily/2026-12-07.html): Tesla's ended SpaceX talks and a Micron downgrade pulled the Nasdaq 100 down 1.6% while the Dow held flat; gold gave back an overnight jump and Bitcoin… (2026-12-07)
 - [Bitcoin loses a quarter; gold up 3.9% before the Fed](https://markets.khodakhah.net/weekly/2026-12-06.html): US payrolls fell and AI doubts returned, yet a Fed rate rise on Wednesday stays priced. The Fed's new projections and Thursday's CPI decide the next move. (2026-12-06)
-- [US jobs fall by 6,000 and Nvidia slides as gold recovers above $3,700](https://markets.khodakhah.net/daily/2026-12-04.html): November payrolls missed forecasts badly and earlier months were revised down, easing fears of a half-point Fed rise next week. Gold recovered part of its… (2026-12-04)
 
 ## Swing Intelligence lessons
 
